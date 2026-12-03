@@ -1,0 +1,179 @@
+/* ==========================================================================
+   REAPERX UI — TOKENS
+   The single source of truth. Nothing in uikit.css may hard-code a colour,
+   radius, duration or font family that is not declared here.
+   ========================================================================== */
+
+:root {
+  /* ---------- 1. COLOUR ---------- */
+
+  /* Brand ramp — the only saturated hue in the system */
+  --brand-50:  #fff1f5;
+  --brand-100: #ffe0e8;
+  --brand-200: #ffc2d1;
+  --brand-300: #ff8fab;
+  --brand-400: #ff3d6e;
+  --brand-500: #ff0048;   /* base */
+  --brand-600: #e6003f;   /* AA-safe base for white text (4.62:1) */
+  --brand-700: #bf0034;
+  --brand-800: #a0002d;   /* deep, used in gradients */
+  --brand-900: #7a0022;
+
+  /* Neutral ramp — dark-first, cool-shifted */
+  --ink-000: #ffffff;
+  --ink-100: #e6e8f0;
+  --ink-200: #b9becf;
+  --ink-300: #8a90a6;
+  --ink-400: #565b6e;
+  --ink-500: #363a49;   /* strong border / hover */
+  --ink-600: #232838;   /* subtle border */
+  --ink-700: #1c1f2b;   /* legacy border */
+  --ink-750: #171923;   /* raised surface */
+  --ink-800: #13141f;   /* row surface */
+  --ink-850: #0f1018;
+  --ink-900: #0b0c14;   /* canvas */
+  --ink-950: #08090f;   /* well / inset */
+
+  /* Status — never used for decoration, only for state */
+  --ok-500: #10b981;
+  --ok-300: #6ee7b7;
+  --warn-500: #f59e0b;
+  --warn-300: #fbbf24;
+  --bad-500: #f43f5e;
+  --bad-300: #fda4af;
+  --info-500: #0ea5e9;
+  --info-300: #7dd3fc;
+
+  /* ---------- 2. SEMANTIC COLOUR ---------- */
+
+  --canvas: var(--ink-900);
+  --surface-1: var(--ink-850);   /* cards */
+  --surface-2: var(--ink-800);   /* rows, inputs */
+  --surface-3: var(--ink-750);   /* hover, popovers */
+  --well: var(--ink-950);        /* inset areas, code */
+
+  --border-subtle: var(--ink-600);
+  --border-strong: var(--ink-500);
+  --border-brand: color-mix(in oklab, var(--brand-500) 55%, transparent);
+
+  --text-primary: var(--ink-000);
+  --text-secondary: #b9becf;
+  --text-muted: #8a90a6;
+  --text-faint: #6b7185;
+  --text-on-brand: #ffffff;
+
+  --focus-ring: 0 0 0 2px var(--canvas), 0 0 0 4px var(--brand-500);
+  --selection: color-mix(in oklab, var(--brand-500) 30%, transparent);
+
+  /* ---------- 3. TYPOGRAPHY ---------- */
+
+  --font-display: "Bizerlin", "Arial Black", system-ui, sans-serif;
+  --font-ui: "LINE Seed Sans", "Noto Sans Thai", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  --text-display-xl: 4.0625rem;  /* 65px */
+  --text-display-l:  3rem;       /* 48px */
+  --text-display-m:  2.25rem;    /* 36px */
+  --text-h1: 2.25rem;            /* 36px */
+  --text-h2: 1.875rem;           /* 30px */
+  --text-h3: 1.5rem;             /* 24px */
+  --text-h4: 1.25rem;            /* 20px */
+  --text-body-l: 1.125rem;       /* 18px */
+  --text-body: 1rem;             /* 16px */
+  --text-body-s: 0.875rem;       /* 14px */
+  --text-caption: 0.75rem;       /* 12px */
+  --text-micro: 0.6875rem;       /* 11px */
+
+  --leading-display: 1;
+  --leading-tight: 1.15;
+  --leading-heading: 1.25;
+  --leading-body: 1.55;
+  --leading-loose: 1.7;
+
+  --weight-regular: 400;
+  --weight-bold: 700;
+  --weight-black: 800;
+
+  --tracking-tight: -0.01em;
+  --tracking-wide: 0.025em;
+  --tracking-widest: 0.1em;
+
+  /* ---------- 4. SPACE (4px grid) ---------- */
+
+  --space-0: 0;
+  --space-1: 0.25rem;   /* 4 */
+  --space-2: 0.5rem;    /* 8 */
+  --space-3: 0.75rem;   /* 12 */
+  --space-4: 1rem;      /* 16 */
+  --space-5: 1.25rem;   /* 20 */
+  --space-6: 1.5rem;    /* 24 */
+  --space-8: 2rem;      /* 32 */
+  --space-10: 2.5rem;   /* 40 */
+  --space-12: 3rem;     /* 48 */
+  --space-16: 4rem;     /* 64 */
+  --space-20: 5rem;     /* 80 */
+  --space-24: 6rem;     /* 96 */
+
+  --section-y: var(--space-24);
+  --gutter: var(--space-4);
+  --container: 75rem;      /* 1200 */
+  --container-wide: 80rem; /* 1280 */
+  --measure: 62ch;
+
+  /* ---------- 5. RADIUS ---------- */
+
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-card: 8px;
+  --radius-button: 12px;
+  --radius-panel: 16px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  /* ---------- 6. ELEVATION ---------- */
+
+  --shadow-1: 0 1px 2px rgb(0 0 0 / 0.4);
+  --shadow-2: 0 4px 12px -2px rgb(0 0 0 / 0.5);
+  --shadow-3: 0 16px 40px -12px rgb(0 0 0 / 0.65);
+  --shadow-4: 0 32px 64px -24px rgb(0 0 0 / 0.8);
+  --glow-brand: 0 18px 56px -30px rgb(255 0 72 / 0.7), 0 0 48px -24px rgb(255 0 72 / 0.45), inset 0 1px 0 rgb(255 255 255 / 0.06);
+  --glow-brand-strong: 0 22px 64px -28px rgb(255 0 72 / 0.85), 0 0 64px -20px rgb(255 0 72 / 0.55), inset 0 1px 0 rgb(255 255 255 / 0.08);
+  --inner-highlight: inset 0 1px 0 rgb(255 255 255 / 0.06);
+
+  /* ---------- 7. MOTION ---------- */
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+
+  --duration-instant: 90ms;
+  --duration-fast: 150ms;
+  --duration-base: 250ms;
+  --duration-slow: 300ms;
+  --duration-entrance: 600ms;
+
+  /* ---------- 8. LAYERS ---------- */
+
+  --z-base: 0;
+  --z-raised: 10;
+  --z-sticky: 40;
+  --z-nav: 50;
+  --z-overlay: 100;
+  --z-modal: 200;
+  --z-toast: 300;
+
+  /* ---------- 9. FOCUS / A11Y ---------- */
+
+  --tap-min: 44px;
+}
+
+/* Reduced motion: one switch, applies to everything */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-instant: 0.01ms;
+    --duration-fast: 0.01ms;
+    --duration-base: 0.01ms;
+    --duration-slow: 0.01ms;
+    --duration-entrance: 0.01ms;
+  }
+}

@@ -1,0 +1,899 @@
+{
+  "probe": {
+    "schemaVersion": 2,
+    "url": "https://www.unwor1d.com/contact",
+    "title": "ติดต่อแอดมิน | Unwor1d Store",
+    "lang": "th",
+    "viewport": {
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "scrollHeight": 1401,
+      "horizontalOverflow": false
+    },
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "ติดต่อแอดมิน",
+        "rect": [
+          16,
+          186,
+          358,
+          36.39
+        ],
+        "style": {
+          "display": "block",
+          "position": "static",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "grid": "none",
+          "flex": "row",
+          "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "border": "0px solid lab(100 0 0 / 0.1)",
+          "radius": "0px",
+          "shadow": "none",
+          "font": "26px/400/36.4px",
+          "family": "thai, thai-fb-leelawadee, thai-fb-noto, thai-fb-thonburi, sans-serif",
+          "color": "rgb(253, 244, 243)"
+        }
+      },
+      {
+        "tag": "h2",
+        "text": "Unwor1d Store",
+        "rect": [
+          98,
+          293.27,
+          166.41,
+          24.64
+        ],
+        "style": {
+          "display": "block",
+          "position": "static",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "grid": "none",
+          "flex": "row",
+          "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "border": "0px solid lab(100 0 0 / 0.1)",
+          "radius": "0px",
+          "shadow": "none",
+          "font": "17px/400/24.65px",
+          "family": "thai, thai-fb-leelawadee, thai-fb-noto, thai-fb-thonburi, sans-serif",
+          "color": "rgb(253, 244, 243)"
+        }
+      },
+      {
+        "tag": "h3",
+        "text": "ติดต่อเรื่องคำสั่งซื้อ",
+        "rect": [
+          88,
+          376.03,
+          105.38,
+          19.5
+        ],
+        "style": {
+          "display": "block",
+          "position": "static",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "grid": "none",
+          "flex": "row",
+          "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "border": "0px solid lab(100 0 0 / 0.1)",
+          "radius": "0px",
+          "shadow": "none",
+          "font": "13px/400/19.5px",
+          "family": "thai, thai-fb-leelawadee, thai-fb-noto, thai-fb-thonburi, sans-serif",
+          "color": "rgb(253, 244, 243)"
+        }
+      },
+      {
+        "tag": "h2",
+        "text": "ช่องทางติดต่อ",
+        "rect": [
+          16,
+          548.97,
+          91.05,
+          22.5
+        ],
+        "style": {
+          "display": "block",
+          "position": "static",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "grid": "none",
+          "flex": "row",
+          "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "border": "0px solid lab(100 0 0 / 0.1)",
+          "radius": "0px",
+          "shadow": "none",
+          "font": "15px/400/22.5px",
+          "family": "thai, thai-fb-leelawadee, thai-fb-noto, thai-fb-thonburi, sans-serif",
+          "color": "rgb(253, 244, 243)"
+        }
+      }
+    ],
+    "interactives": [
+      {
+        "index": 0,
+        "tag": "a",
+        "cls": "_4FZ8EG_brand",
+        "text": "Unwor1d Store",
+        "aria": "Unwor1d Store",
+        "title": null,
+        "name": null,
+        "value": null,
+        "href": "/home",
+        "resolvedHref": "https://www.unwor1d.com/home",
+        "rect": [
+          23,
+          23,
+          141.59,
+          32
+        ],
+        "style": {
+          "display": "flex",
+          "position": "static",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "10px",
+          "grid": "none",
+          "flex": "row",
+          "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "border": "0px solid lab(100 0 0 / 0.1)",
+          "radius": "0px",
+          "shadow": "none",
+          "font": "16px/400/24px",
+          "family": "thai-rg, thai-fb-leelawadee, thai-fb-noto, thai-fb-thonburi, sans-serif",
+          "color": "rgb(245, 245, 245)"
+        }
+      },
+      {
+        "index": 1,
+        "tag": "a",
+        "cls": "_4FZ8EG_signin",
+        "text": "เข้าสู่ระบบ",
+        "aria": null,
+        "title": null,
+        "name": null,
+        "value": null,
+        "href": "/signin",
+        "resolvedHref": "https://www.unwor1d.com/signin",
+        "rect": [
+          207.81,
+          20,
+          75.19,
+          38
+        ],
+        "style": {
+          "display": "flex",
+          "position": "static",
+          "padding": "0px 12px",
+          "margin": "0px",
+          "gap": "normal",
+          "grid": "none",
+          "flex": "row",
+          "bg": "color(srgb 0.148784 0.148784 0.152196) none repeat scroll 0% 0% / auto padding-box border-box",
+          "border": "0px solid lab(100 0 0 / 0.1)",
+          "radius": "12px",
+          "shadow": "none",
+          "font": "13px/400/19.5px",
+          "family": "thai-rg, thai-fb-leelawadee, thai-fb-noto, thai-fb-thonburi, sans-serif",
+          "color": "rgb(245, 245, 245)"
+        }
+      },
+      {
+        "index": 2,
+        "tag": "button",
+        "cls": "_4FZ8EG_toggle undefined",
+        "text": "",
+        "aria": "สลับโหมดมืด/สว่าง",
+        "title": "สลับโหมดมืด/สว่าง",
+        "name": null,
+        "value": null,
+        "href": null,
+        "resolvedHref": null,
+        "rect": [
+          289,
+          20,
+          38,
+          38
+        ],
+        "style": {
+          "display": "grid",
+          "position": "static",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "grid": "38px",
+          "flex": "row",
+          "bg": "color(srgb 0.148784 0.148784 0.152196) none repeat scroll 0% 0% / auto padding-box border-box",
+          "border": "0px none rgb(245, 245, 245)",
+          "radius": "12px",
+          "shadow": "none",
+          "font": "16px/400/24px",
+          "family": "thai-rg, thai-fb-leelawadee, thai-fb-noto, thai-fb-thonburi, sans-serif",
+          "color": "rgb(245, 245, 245)"
+        }
+      },
+      {
+        "index": 3,
+        "tag": "button",
+        "cls": "_4FZ8EG_toggle",
+        "text": "",
+        "aria": "เปิดเมนู",
+        "title": null,
+        "name": null,
+        "value": null,
+        "href": null,
+        "resolvedHref": null,
+        "rect": [
+          333,
+          20,
+          38,
+          38
+        ],
+        "style": {
+          "display": "grid",
+          "position": "static",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "grid": "38px",
+          "flex": "row",
+          "bg": "color(srgb 0.148784 0.148784 0.152196) none repeat scroll 0% 0% / auto padding-box border-box",
+          "border": "0px none rgb(245, 245, 245)",
+          "radius": "12px",
+          "shadow": "none",
+          "font": "16px/400/24px",
+          "family": "thai-rg, thai-fb-leelawadee, thai-fb-noto, thai-fb-thonburi, sans-serif",
+          "color": "rgb(245, 245, 245)"
+        }
+      },
+      {
+        "index": 4,
+        "tag": "a",
+        "cls": "J3q-aa_crumbHome",
+        "text": "",
+        "aria": "หน้าแรก",
+        "title": null,
+        "name": null,
+        "value": null,
+        "href": "/home",
+        "resolvedHref": "https://www.unwor1d.com/home",
+        "rect": [
+          22,
+          130,
+          26,
+          26
+        ],
+        "style": {
+          "display": "grid",
+          "position": "static",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "grid": "26px",
+          "flex": "row",
+          "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "border": "0px solid lab(100 0 0 / 0.1)",
+          "radius": "8px",
+          "shadow": "none",
+          "font": "12px/400/19.2px",
+          "family": "thai-rg, thai-fb-leelawadee, thai-fb-noto, thai-fb-thonburi, sans-serif",
+          "color": "rgb(171, 163, 162)"
+        }
+      },
+      {
+        "index": 5,
+        "tag": "a",
+        "cls": "J3q-aa_orderLink",
+        "text": "ดูคำสั่งซื้อของคุณ",
+        "aria": null,
+        "title": null,
+        "name": null,
+        "value": null,
+        "href": "/user/orders",
+        "resolvedHref": "https://www.unwor1d.com/user/orders",
+        "rect": [
+          50,
+          462.97,
+          133.22,
+          34
+        ],
+        "style": {
+          "display": "inline-flex",
+          "position": "static",
+          "padding": "0px 12px",
+          "margin": "0px",
+          "gap": "6px",
+          "grid": "none",
+          "flex": "row",
+          "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "border": "1px solid color(srgb 0.992157 0.956863 0.952941 / 0.09)",
+          "radius": "10px",
+          "shadow": "none",
+          "font": "12px/400/18px",
+          "family": "thai-rg, thai-fb-leelawadee, thai-fb-noto, thai-fb-thonburi, sans-serif",
+          "color": "rgb(253, 244, 243)"
+        }
+      },
+      {
+        "index": 6,
+        "tag": "a",
+        "cls": "J3q-aa_channel",
+        "text": "Discord พูดคุย สอบถามสินค้า และแจ้งปัญหากับร้าน เปิด Discord",
+        "aria": "เปิด Discord (เปิดแท็บใหม่)",
+        "title": null,
+        "name": null,
+        "value": null,
+        "href": "https://discord.gg/QNURJufBwj",
+        "resolvedHref": "https://discord.gg/QNURJufBwj",
+        "rect": [
+          16,
+          583.47,
+          358,
+          71.14
+        ],
+        "style": {
+          "display": "flex",
+          "position": "static",
+          "padding": "14px",
+          "margin": "0px",
+          "gap": "12px",
+          "grid": "none",
+          "flex": "row",
+          "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "border": "0px solid lab(100 0 0 / 0.1)",
+          "radius": "0px",
+          "shadow": "none",
+          "font": "16px/400/24px",
+          "family": "thai-rg, thai-fb-leelawadee, thai-fb-noto, thai-fb-thonburi, sans-serif",
+          "color": "rgb(253, 244, 243)"
+        }
+      },
+      {
+        "index": 7,
+        "tag": "a",
+        "cls": "J3q-aa_channel",
+        "text": "YouTube ติดตามวิดีโอและเนื้อหาจากร้าน เปิด YouTube",
+        "aria": "เปิด YouTube (เปิดแท็บใหม่)",
+        "title": null,
+        "name": null,
+        "value": null,
+        "href": "https://www.youtube.com/@unwor1dstore",
+        "resolvedHref": "https://www.youtube.com/@unwor1dstore",
+        "rect": [
+          16,
+          654.61,
+          358,
+          72.14
+        ],
+        "style": {
+          "display": "flex",
+          "position": "static",
+          "padding": "14px",
+          "margin": "0px",
+          "gap": "12px",
+          "grid": "none",
+          "flex": "row",
+          "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "border": "",
+          "radius": "0px",
+          "shadow": "none",
+          "font": "16px/400/24px",
+          "family": "thai-rg, thai-fb-leelawadee, thai-fb-noto, thai-fb-thonburi, sans-serif",
+          "color": "rgb(253, 244, 243)"
+        }
+      },
+      {
+        "index": 8,
+        "tag": "a",
+        "cls": "no-underline hover:underline",
+        "text": "",
+        "aria": null,
+        "title": null,
+        "name": null,
+        "value": null,
+        "href": "https://rzxhub.com",
+        "resolvedHref": "https://rzxhub.com/",
+        "rect": [
+          169.22,
+          890.25,
+          90.94,
+          15
+        ],
+        "style": {
+          "display": "block",
+          "position": "static",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "grid": "none",
+          "flex": "row",
+          "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "border": "0px solid lab(100 0 0 / 0.1)",
+          "radius": "0px",
+          "shadow": "none",
+          "font": "10px/400/15px",
+          "family": "thai-rg, thai-fb-leelawadee, thai-fb-noto, thai-fb-thonburi, sans-serif",
+          "color": "rgb(163, 163, 163)"
+        }
+      },
+      {
+        "index": 9,
+        "tag": "a",
+        "cls": "no-underline hover:underline",
+        "text": "",
+        "aria": null,
+        "title": null,
+        "name": null,
+        "value": null,
+        "href": "/privacy",
+        "resolvedHref": "https://www.unwor1d.com/privacy",
+        "rect": [
+          275.38,
+          890.25,
+          66.39,
+          15
+        ],
+        "style": {
+          "display": "block",
+          "position": "static",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "grid": "none",
+          "flex": "row",
+          "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "border": "0px solid lab(100 0 0 / 0.1)",
+          "radius": "0px",
+          "shadow": "none",
+          "font": "10px/400/15px",
+          "family": "thai-rg, thai-fb-leelawadee, thai-fb-noto, thai-fb-thonburi, sans-serif",
+          "color": "rgb(163, 163, 163)"
+        }
+      },
+      {
+        "index": 10,
+        "tag": "a",
+        "cls": "as8s1W_reportLink",
+        "text": "",
+        "aria": null,
+        "title": null,
+        "name": null,
+        "value": null,
+        "href": "https://discord.gg/EA7AznfhMK",
+        "resolvedHref": "https://discord.gg/EA7AznfhMK",
+        "rect": [
+          91.98,
+          938,
+          84.45,
+          13.75
+        ],
+        "style": {
+          "display": "block",
+          "position": "static",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "grid": "none",
+          "flex": "row",
+          "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "border": "0px solid lab(100 0 0 / 0.1)",
+          "radius": "0px",
+          "shadow": "none",
+          "font": "11px/400/13.75px",
+          "family": "thai-rg, thai-fb-leelawadee, thai-fb-noto, thai-fb-thonburi, sans-serif",
+          "color": "rgb(245, 245, 245)"
+        }
+      },
+      {
+        "index": 11,
+        "tag": "a",
+        "cls": "as8s1W_brandLink",
+        "text": "",
+        "aria": "RZXHUB",
+        "title": null,
+        "name": null,
+        "value": null,
+        "href": "https://rzxhub.com",
+        "resolvedHref": "https://rzxhub.com/",
+        "rect": [
+          209.44,
+          921.5,
+          88.56,
+          30
+        ],
+        "style": {
+          "display": "flex",
+          "position": "static",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "grid": "none",
+          "flex": "row",
+          "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "border": "0px solid lab(100 0 0 / 0.1)",
+          "radius": "0px",
+          "shadow": "none",
+          "font": "16px/400/24px",
+          "family": "thai-rg, thai-fb-leelawadee, thai-fb-noto, thai-fb-thonburi, sans-serif",
+          "color": "rgb(255, 255, 255)"
+        }
+      },
+      {
+        "index": 12,
+        "tag": "button",
+        "cls": "QKU-VG_overlayIcon",
+        "text": "",
+        "aria": "ดูทั้งหมด",
+        "title": null,
+        "name": null,
+        "value": null,
+        "href": null,
+        "resolvedHref": null,
+        "rect": [
+          204,
+          764,
+          22,
+          22
+        ],
+        "style": {
+          "display": "grid",
+          "position": "static",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "grid": "22px",
+          "flex": "row",
+          "bg": "rgba(0, 0, 0, 0) none repeat scroll 0px 0px / auto padding-box border-box",
+          "border": "0px none rgb(163, 163, 163)",
+          "radius": "6px",
+          "shadow": "none",
+          "font": "16px/400/24px",
+          "family": "thai-rg, thai-fb-leelawadee, thai-fb-noto, thai-fb-thonburi, sans-serif",
+          "color": "rgb(163, 163, 163)"
+        }
+      },
+      {
+        "index": 13,
+        "tag": "button",
+        "cls": "QKU-VG_overlayIcon",
+        "text": "",
+        "aria": "ปิดรายการซื้อล่าสุด",
+        "title": null,
+        "name": null,
+        "value": null,
+        "href": null,
+        "resolvedHref": null,
+        "rect": [
+          230,
+          764,
+          22,
+          22
+        ],
+        "style": {
+          "display": "grid",
+          "position": "static",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "grid": "22px",
+          "flex": "row",
+          "bg": "rgba(0, 0, 0, 0) none repeat scroll 0px 0px / auto padding-box border-box",
+          "border": "0px none rgb(163, 163, 163)",
+          "radius": "6px",
+          "shadow": "none",
+          "font": "16px/400/24px",
+          "family": "thai-rg, thai-fb-leelawadee, thai-fb-noto, thai-fb-thonburi, sans-serif",
+          "color": "rgb(163, 163, 163)"
+        }
+      }
+    ],
+    "images": [
+      {
+        "alt": "",
+        "src": "https://www.unwor1d.com/uploads/logo/1790449673857-5d0b4f0d19a9-w640.webp",
+        "natural": [
+          320,
+          320
+        ],
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "fit": "contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.unwor1d.com/uploads/logo/1790449673857-5d0b4f0d19a9-w640.webp",
+        "natural": [
+          320,
+          320
+        ],
+        "rect": [
+          25,
+          25,
+          28,
+          28
+        ],
+        "fit": "contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.unwor1d.com/uploads/logo/1790449673857-5d0b4f0d19a9-w640.webp",
+        "natural": [
+          48,
+          48
+        ],
+        "rect": [
+          36,
+          291.78,
+          48,
+          48
+        ],
+        "fit": "contain"
+      },
+      {
+        "alt": "",
+        "src": "https://www.unwor1d.com/uploads/products/1790438895768-aa8c313025db.webp",
+        "natural": [
+          27,
+          27
+        ],
+        "rect": [
+          22,
+          797,
+          28,
+          28
+        ],
+        "fit": "cover"
+      },
+      {
+        "alt": "",
+        "src": "https://www.unwor1d.com/uploads/products/1790438884436-034ab76eb836-w640.webp",
+        "natural": [
+          32,
+          32
+        ],
+        "rect": [
+          27.6,
+          802.65,
+          26.6,
+          26.6
+        ],
+        "fit": "cover"
+      },
+      {
+        "alt": "",
+        "src": "https://www.unwor1d.com/uploads/products/1790438892114-42c2fead09f4-w640.webp",
+        "natural": [
+          32,
+          32
+        ],
+        "rect": [
+          33.2,
+          808.3,
+          25.2,
+          25.2
+        ],
+        "fit": "cover"
+      },
+      {
+        "alt": "",
+        "src": "https://www.unwor1d.com/uploads/products/1795339402286-cd18941b3486-w640.webp",
+        "natural": [
+          32,
+          32
+        ],
+        "rect": [
+          33.2,
+          808.3,
+          25.2,
+          25.2
+        ],
+        "fit": "cover"
+      },
+      {
+        "alt": "",
+        "src": "https://www.unwor1d.com/uploads/products/1790438893350-d551b4767630-w640.webp",
+        "natural": [
+          32,
+          32
+        ],
+        "rect": [
+          33.2,
+          808.3,
+          25.2,
+          25.2
+        ],
+        "fit": "cover"
+      }
+    ],
+    "outline": [
+      {
+        "tag": "nav",
+        "cls": "_4FZ8EG_bar",
+        "rect": [
+          10,
+          10,
+          370,
+          58
+        ],
+        "style": {
+          "display": "flex",
+          "position": "fixed",
+          "padding": "0px 8px 0px 12px",
+          "margin": "0px",
+          "gap": "10px",
+          "grid": "none",
+          "flex": "row",
+          "bg": "color(srgb 0.0760784 0.0760784 0.0798039) none repeat scroll 0% 0% / auto padding-box border-box",
+          "border": "1px solid rgba(0, 0, 0, 0)",
+          "radius": "16px",
+          "shadow": "rgba(0, 0, 0, 0.45) 0px 10px 30px -12px",
+          "font": "16px/400/24px",
+          "family": "thai-rg, thai-fb-leelawadee, thai-fb-noto, thai-fb-thonburi, sans-serif",
+          "color": "rgb(245, 245, 245)"
+        }
+      },
+      {
+        "tag": "main",
+        "cls": "J3q-aa_page",
+        "rect": [
+          0,
+          106,
+          390,
+          695.25
+        ],
+        "style": {
+          "display": "block",
+          "position": "static",
+          "padding": "20px 16px 48px",
+          "margin": "0px",
+          "gap": "normal",
+          "grid": "none",
+          "flex": "row",
+          "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "border": "0px solid lab(100 0 0 / 0.1)",
+          "radius": "0px",
+          "shadow": "none",
+          "font": "16px/400/24px",
+          "family": "thai-rg, thai-fb-leelawadee, thai-fb-noto, thai-fb-thonburi, sans-serif",
+          "color": "rgb(253, 244, 243)"
+        }
+      },
+      {
+        "tag": "div",
+        "cls": "J3q-aa_container",
+        "rect": [
+          16,
+          126,
+          358,
+          627.25
+        ],
+        "style": {
+          "display": "block",
+          "position": "static",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "grid": "none",
+          "flex": "row",
+          "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "border": "0px solid lab(100 0 0 / 0.1)",
+          "radius": "0px",
+          "shadow": "none",
+          "font": "16px/400/24px",
+          "family": "thai-rg, thai-fb-leelawadee, thai-fb-noto, thai-fb-thonburi, sans-serif",
+          "color": "rgb(253, 244, 243)"
+        }
+      },
+      {
+        "tag": "nav",
+        "cls": "J3q-aa_breadcrumb",
+        "rect": [
+          16,
+          126,
+          137.84,
+          34
+        ],
+        "style": {
+          "display": "inline-flex",
+          "position": "static",
+          "padding": "4px 16px 4px 6px",
+          "margin": "0px 0px 26px",
+          "gap": "12px",
+          "grid": "none",
+          "flex": "row",
+          "bg": "color(srgb 0.992157 0.956863 0.952941 / 0.03) none repeat scroll 0% 0% / auto padding-box border-box",
+          "border": "0px solid lab(100 0 0 / 0.1)",
+          "radius": "12px",
+          "shadow": "color(srgb 0.992157 0.956863 0.952941 / 0.09) 0px 0px 0px 1px inset",
+          "font": "12px/400/19.2px",
+          "family": "thai-rg, thai-fb-leelawadee, thai-fb-noto, thai-fb-thonburi, sans-serif",
+          "color": "rgb(171, 163, 162)"
+        }
+      },
+      {
+        "tag": "section",
+        "cls": "J3q-aa_channels",
+        "rect": [
+          16,
+          548.97,
+          358,
+          204.28
+        ],
+        "style": {
+          "display": "block",
+          "position": "static",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "grid": "none",
+          "flex": "row",
+          "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "border": "0px solid lab(100 0 0 / 0.1)",
+          "radius": "0px",
+          "shadow": "none",
+          "font": "16px/400/24px",
+          "family": "thai-rg, thai-fb-leelawadee, thai-fb-noto, thai-fb-thonburi, sans-serif",
+          "color": "rgb(253, 244, 243)"
+        }
+      },
+      {
+        "tag": "footer",
+        "cls": "w-full mt-16",
+        "rect": [
+          0,
+          865.25,
+          390,
+          110.5
+        ],
+        "style": {
+          "display": "block",
+          "position": "static",
+          "padding": "0px",
+          "margin": "64px 0px 0px",
+          "gap": "normal",
+          "grid": "none",
+          "flex": "row",
+          "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "border": "0px solid lab(100 0 0 / 0.1)",
+          "radius": "0px",
+          "shadow": "none",
+          "font": "16px/400/24px",
+          "family": "thai-rg, thai-fb-leelawadee, thai-fb-noto, thai-fb-thonburi, sans-serif",
+          "color": "rgb(255, 255, 255)"
+        }
+      }
+    ],
+    "stateRules": [
+      {
+        "selector": "from-cdn-bundle",
+        "css": "captured-in-raw/css"
+      }
+    ],
+    "motionRules": [
+      {
+        "selector": "from-cdn-bundle",
+        "css": "captured-in-raw/css"
+      }
+    ],
+    "keyframes": [
+      "captured-in-raw/css"
+    ],
+    "summary": {
+      "outlineNodes": 6,
+      "interactiveCount": 14,
+      "imageCount": 8
+    }
+  }
+}

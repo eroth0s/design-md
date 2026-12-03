@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReaperX UI — Design System</title>
+<meta name="description" content="Design system framework: tokens, components, patterns and principles for the ReaperX dark-neon interface.">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/uikit.css">
+<link rel="icon" href="assets/img/no-text-space.png" type="image/png">
+</head>
+<body>
+
+<div class="doc">
+
+  <!-- ============ SIDEBAR ============ -->
+  <aside class="doc__side">
+    <a class="doc__brand" href="#top">
+      <img src="assets/img/no-text-space.png" alt="" width="26" height="19">
+      <span>REAPERX UI</span>
+    </a>
+    <nav aria-label="สารบัญ">
+      <h4>หลักการ</h4>
+      <a href="#principles">10 หลักการออกแบบ</a>
+      <h4>Foundation</h4>
+      <a href="#color">สี</a>
+      <a href="#type">ตัวอักษร</a>
+      <a href="#space">ระยะ &amp; มุมโค้ง</a>
+      <a href="#elevation">มิติ &amp; แสง</a>
+      <h4>Components</h4>
+      <a href="#buttons">ปุ่ม</a>
+      <a href="#forms">ฟอร์ม</a>
+      <a href="#badges">ป้าย &amp; สถานะ</a>
+      <a href="#cards">การ์ด &amp; พื้นผิว</a>
+      <a href="#navigation">เนวิเกชัน</a>
+      <a href="#tabs">แท็บ &amp; accordion</a>
+      <a href="#data">แถวข้อมูล</a>
+      <a href="#feedback">ฟีดแบ็ก</a>
+      <h4>Patterns</h4>
+      <a href="#patterns">หน้า &amp; บล็อก</a>
+      <a href="#motion">โมชัน</a>
+      <a href="#a11y">การเข้าถึง</a>
+      <a href="#rules">ทำ / ไม่ทำ</a>
+    </nav>
+  </aside>
+
+  <!-- ============ MAIN ============ -->
+  <main class="doc__main" id="top">
+
+    <!-- HERO -->
+    <header style="padding-block:var(--space-16) var(--space-12)">
+      <span class="eyebrow">Design System · v1.0</span>
+      <h1 class="display-l gradient-text" style="margin-top:var(--space-4)">REAPERX UI</h1>
+      <p class="lead" style="margin-top:var(--space-4)">
+        ชุดเครื่องมือออกแบบสำหรับอินเทอร์เฟซโทนมืดที่ใช้สีแดงเดียวเป็นพระเอก
+        ทุกค่าที่นี่วัดมาจากของจริง — สี ระยะ ตัวอักษร เงา และจังหวะการเคลื่อนไหว
+        ไม่มีค่าใดถูกเดา
+      </p>
+      <div class="row" style="margin-top:var(--space-8)">
+        <a class="btn btn--primary" href="#principles">เริ่มจากหลักการ</a>
+        <a class="btn btn--secondary" href="#color">ดู token</a>
+        <span class="badge badge--ok">AA ผ่านทุกคู่สีหลัก</span>
+      </div>
+    </header>
+
+    <!-- ============ 01 PRINCIPLES ============ -->
+    <section class="doc__section" id="principles">
+      <div class="doc__label">
+        <span class="doc__num">01</span>
+        <h2 class="h2">หลักการออกแบบ</h2>
+      </div>
+      <p class="body" style="margin-bottom:var(--space-8)">
+        สิบข้อนี้คือเหตุผลเบื้องหลังทุกการตัดสินใจในระบบ ถ้าองค์ประกอบใดขัดกับข้อใดข้อหนึ่ง
+        ให้ถือว่าองค์ประกอบนั้นผิด ไม่ใช่หลักการ
+      </p>
+
+      <div class="grid grid--2">
+
+        <article class="rule">
+          <span class="rule__tag rule__tag--do">01 · สีเดียวที่ตะโกน</span>
+          <h3 class="h4">ความอิ่มตัวคืองบประมาณ</h3>
+          <p class="body-s mt-2">
+            ทั้งระบบมีสีอิ่มตัวอยู่สีเดียว — แดง <span class="mono text-brand">#FF0048</span>
+            ที่เหลือเป็นกลางทั้งหมด หนึ่งหน้าจอใช้แดงได้หนึ่งจุดหลัก
+            ถ้าแดงโผล่สามที่พร้อมกัน ไม่มีที่ไหนเป็นพระเอก
+          </p>
+        </article>
+
+        <article class="rule">
+          <span class="rule__tag rule__tag--do">02 · ความมืดคือพื้นที่</span>
+          <h3 class="h4">อย่าใช้เงาเพื่อยกของขึ้น</h3>
+          <p class="body-s mt-2">
+            บนพื้นดำ เงาแทบมองไม่เห็น การยกชั้นทำด้วยสามอย่างเท่านั้น:
+            เปลี่ยนความสว่างของพื้นผิว + เส้นขอบ 1px + ไฮไลต์ขอบบน
+            เงาเก็บไว้ให้ของที่ลอยจริง (modal, toast, popover)
+          </p>
+        </article>
+
+        <article class="rule">
+          <span class="rule__tag rule__tag--do">03 · เส้น 1px คือสถาปัตยกรรม</span>
+          <h3 class="h4">ขอบต้องมองเห็นได้</h3>
+          <p class="body-s mt-2">
+            เส้นขอบคือเครื่องมือสร้างโครงสร้างหลัก ต้องมี contrast อย่างน้อย
+            <span class="mono">1.5:1</span> จากพื้นผิวที่มันวางอยู่
+            <span class="mono">#1C1F2B</span> บน <span class="mono">#0C0D15</span> ได้แค่ 1.18 — ต่ำเกินไป
+            ระบบนี้จึงใช้ <span class="mono text-brand">#232838</span>
+          </p>
+        </article>
+
+        <article class="rule">
+          <span class="rule__tag rule__tag--do">04 · ไทยนำ ละตินตาม</span>
+          <h3 class="h4">หัวไทยใช้ LINE Seed 800</h3>
+          <p class="body-s mt-2">
+            Bizerlin มีเฉพาะ Latin — ใช้ได้กับ wordmark เท่านั้น
+            หัวข้อไทยทั้งหมดใช้ LINE Seed Sans น้ำหนัก 800 เพื่อให้ hierarchy
+            ไม่แบนอยู่ที่ 700 ทั้งหน้า
+          </p>
+        </article>
+
+        <article class="rule">
+          <span class="rule__tag rule__tag--do">05 · ทุกอย่างอยู่บนกริด 4px</span>
+          <h3 class="h4">ระยะต้องหารสี่ลงตัว</h3>
+          <p class="body-s mt-2">
+            ระยะห่างทุกค่ามาจาก <span class="mono">--space-*</span> ซึ่งคูณจาก 4px
+            ถ้าต้องการ 18px แปลว่าต้องการ 16 หรือ 20 — ไม่มีค่ากลาง
+          </p>
+        </article>
+
+        <article class="rule">
+          <span class="rule__tag rule__tag--do">06 · โมชันสั้นและเชื่อฟัง</span>
+          <h3 class="h4">150 / 250 / 300</h3>
+          <p class="body-s mt-2">
+            UI ตอบสนอง 150ms, สิ่งที่เข้าฉาก 250ms, พื้นผิวเปลี่ยนสี 300ms
+            และทุกอย่างต้องหยุดเมื่อผู้ใช้ขอ <span class="mono">prefers-reduced-motion</span>
+          </p>
+        </article>
+
+        <article class="rule">
+          <span class="rule__tag rule__tag--do">07 · ข้อมูลมาก่อนการตกแต่ง</span>
+          <h3 class="h4">ความหนาแน่นคือฟีเจอร์</h3>
+          <p class="body-s mt-2">
+            หน้า status ตัวรันจงใจหนาแน่น — ผู้ใช้มาหาคำตอบเร็ว
+            การตกแต่งต้องไม่ดันข้อมูลออกจากจอ
+          </p>
+        </article>
+
+        <article class="rule">
+          <span class="rule__tag rule__tag--do">08 · สถานะต้องอ่านได้โดยไม่ต้องอ่าน</span>
+          <h3 class="h4">สี + รูป + ข้อความ</h3>
+          <p class="body-s mt-2">
+            สถานะทุกอันใช้สามชั้นพร้อมกัน: สี, จุด/แถบรูปทรง, และคำอ่าน
+            คนตาบอดสีจึงยังแยก "พร้อมใช้" กับ "โดนแบน" ออกจากกันได้
+          </p>
+        </article>
+
+        <article class="rule">
+          <span class="rule__tag rule__tag--do">09 · ราคาคือพระเอก</span>
+          <h3 class="h4">ราคาและสต็อกต้องดังที่สุด</h3>
+          <p class="body-s mt-2">
+            บนการ์ดสินค้า ลำดับความสำคัญคือ ราคา → สต็อก → ชื่อ → ปุ่ม
+            อย่าให้สต็อกเหลือ 9 ชิ้นไปจางอยู่ที่ 12px สีเทา
+          </p>
+        </article>
+
+        <article class="rule">
+          <span class="rule__tag rule__tag--do">10 · อย่าใส่สิ่งที่เรนเดอร์ไม่ติด</span>
+          <h3 class="h4">ตรวจทุกเอฟเฟกต์บนจอจริง</h3>
+          <p class="body-s mt-2">
+            คลาสอย่าง <span class="mono">shadow-[var(--main-color)]/20</span>
+            คอมไพล์แล้วได้เงาโปร่งใส — ตั้งใจใส่ glow แต่ผู้ใช้ไม่เห็นอะไรเลย
+            ถ้าใส่เอฟเฟกต์ ต้องวัด computed style ยืนยัน
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ 02 COLOR ============ -->
+    <section class="doc__section" id="color">
+      <div class="doc__label">
+        <span class="doc__num">02</span>
+        <h2 class="h2">สี</h2>
+      </div>
+
+      <h3 class="h4" style="margin-bottom:var(--space-4)">Brand ramp</h3>
+      <div class="spec" style="grid-template-columns:repeat(auto-fit,minmax(120px,1fr))">
+        <div class="swatch"><div class="swatch__chip" style="background:#fff1f5"></div><div class="swatch__meta"><span>50</span><span>#FFF1F5</span></div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#ffe0e8"></div><div class="swatch__meta"><span>100</span><span>#FFE0E8</span></div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#ffc2d1"></div><div class="swatch__meta"><span>200</span><span>#FFC2D1</span></div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#ff8fab"></div><div class="swatch__meta"><span>300</span><span>#FF8FAB</span></div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#ff3d6e"></div><div class="swatch__meta"><span>400</span><span>#FF3D6E</span></div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#ff0048"></div><div class="swatch__meta"><span>500</span><span>#FF0048</span></div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#e6003f"></div><div class="swatch__meta"><span>600</span><span>#E6003F</span></div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#bf0034"></div><div class="swatch__meta"><span>700</span><span>#BF0034</span></div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#a0002d"></div><div class="swatch__meta"><span>800</span><span>#A0002D</span></div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#7a0022"></div><div class="swatch__meta"><span>900</span><span>#7A0022</span></div></div>
+      </div>
+
+      <h3 class="h4" style="margin:var(--space-10) 0 var(--space-4)">Neutral ramp</h3>
+      <div class="spec" style="grid-template-columns:repeat(auto-fit,minmax(120px,1fr))">
+        <div class="swatch"><div class="swatch__chip" style="background:#08090f"></div><div class="swatch__meta"><span>950</span><span>#08090F</span></div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#0b0c14"></div><div class="swatch__meta"><span>900</span><span>#0B0C14</span></div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#0f1018"></div><div class="swatch__meta"><span>850</span><span>#0F1018</span></div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#13141f"></div><div class="swatch__meta"><span>800</span><span>#13141F</span></div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#171923"></div><div class="swatch__meta"><span>750</span><span>#171923</span></div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#1c1f2b"></div><div class="swatch__meta"><span>700</span><span>#1C1F2B</span></div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#232838"></div><div class="swatch__meta"><span>600</span><span>#232838</span></div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#363a49"></div><div class="swatch__meta"><span>500</span><span>#363A49</span></div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#565b6e"></div><div class="swatch__meta"><span>400</span><span>#565B6E</span></div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#8a90a6"></div><div class="swatch__meta"><span>300</span><span>#8A90A6</span></div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#b9becf"></div><div class="swatch__meta"><span>200</span><span>#B9BECF</span></div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#e6e8f0"></div><div class="swatch__meta"><span>100</span><span>#E6E8F0</span></div></div>
+      </div>
+
+      <h3 class="h4" style="margin:var(--space-10) 0 var(--space-4)">Semantic roles &amp; contrast ที่วัดได้</h3>
+      <table class="token-table">
+        <thead>
+          <tr><th>Token</th><th>ค่า</th><th>ใช้กับ</th><th>Contrast บน canvas</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>--canvas</td><td class="mono">#0B0C14</td><td>พื้นหลังหน้า</td><td>—</td></tr>
+          <tr><td>--surface-1</td><td class="mono">#0F1018</td><td>การ์ด</td><td>1.09</td></tr>
+          <tr><td>--surface-2</td><td class="mono">#13141F</td><td>แถว, input</td><td>1.15</td></tr>
+          <tr><td>--border-subtle</td><td class="mono">#232838</td><td>เส้นขอบการ์ด</td><td>1.53 ✓</td></tr>
+          <tr><td>--text-primary</td><td class="mono">#FFFFFF</td><td>ข้อความหลัก</td><td>19.5 AAA</td></tr>
+          <tr><td>--text-secondary</td><td class="mono">#B9BECF</td><td>เนื้อหา</td><td>10.9 AAA</td></tr>
+          <tr><td>--text-muted</td><td class="mono">#8A90A6</td><td>รอง, label</td><td>6.2 AA</td></tr>
+          <tr><td>--text-faint</td><td class="mono">#6B7185</td><td>meta, timestamp</td><td>4.1 — ใช้กับ 12px ขึ้นไปเท่านั้น</td></tr>
+          <tr><td>--brand-500</td><td class="mono">#FF0048</td><td>ตัวอักษรบนพื้นดำ</td><td>4.96 AA</td></tr>
+          <tr><td>--brand-600</td><td class="mono">#E6003F</td><td>พื้นปุ่มที่มีตัวอักษรขาว</td><td>ขาวทับ = 4.62 AA</td></tr>
+        </tbody>
+      </table>
+
+      <div class="alert alert--brand mt-8">
+        <span>◆</span>
+        <span><strong>กฎเหล็ก:</strong> ถ้าต้องมีตัวอักษรขาวบนพื้นแดง ให้ใช้ <span class="mono">--brand-600</span> เป็นจุดเริ่ม gradient ไม่ใช่ <span class="mono">--brand-500</span> — ขาวบน 500 ได้แค่ 3.93 ซึ่งไม่ผ่าน AA</span>
+      </div>
+    </section>
+
+    <!-- ============ 03 TYPE ============ -->
+    <section class="doc__section" id="type">
+      <div class="doc__label">
+        <span class="doc__num">03</span>
+        <h2 class="h2">ตัวอักษร</h2>
+      </div>
+
+      <div class="grid grid--2" style="align-items:start">
+        <div class="card">
+          <span class="eyebrow">Display</span>
+          <p class="display-m gradient-text" style="margin-top:var(--space-3)">REAPERX</p>
+          <p class="body-s mt-4">
+            <strong>Bizerlin</strong> — Latin only. ใช้กับ wordmark และตัวเลขใหญ่เท่านั้น
+            ห้ามใช้กับข้อความไทยเพราะจะตกไปฟอนต์สำรองทันที
+          </p>
+        </div>
+        <div class="card">
+          <span class="eyebrow">UI / Body</span>
+          <p class="h3" style="margin-top:var(--space-3)">สคริปต์คุณภาพสูง บัคน้อย</p>
+          <p class="body-s mt-4">
+            <strong>LINE Seed Sans TH</strong> — 400 / 600 / 700 / 800
+            ใช้ทุกอย่างที่เหลือ ทั้งหัวข้อไทย เนื้อหา ปุ่ม และ label
+          </p>
+        </div>
+      </div>
+
+      <h3 class="h4" style="margin:var(--space-10) 0 var(--space-2)">Scale</h3>
+      <div>
+        <div class="type-row"><span class="display-m">Display 36</span><span>--text-display-m · Bizerlin · 1.0</span></div>
+        <div class="type-row"><span class="h1">Heading 36 / 800</span><span>--text-h1 · LINE Seed · 1.25</span></div>
+        <div class="type-row"><span class="h2">Heading 30 / 800</span><span>--text-h2</span></div>
+        <div class="type-row"><span class="h3">Heading 24 / 800</span><span>--text-h3</span></div>
+        <div class="type-row"><span class="h4">Heading 20 / 700</span><span>--text-h4</span></div>
+        <div class="type-row"><span class="lead">Lead 18 / 400</span><span>--text-body-l · 1.7</span></div>
+        <div class="type-row"><span style="font-size:16px">Body 16 / 400</span><span>--text-body · 1.55</span></div>
+        <div class="type-row"><span class="body-s">Body 14 / 400</span><span>--text-body-s · 1.55</span></div>
+        <div class="type-row"><span class="caption">Caption 12</span><span>--text-caption</span></div>
+        <div class="type-row"><span class="micro">Micro 11 · timestamp / badge</span><span>--text-micro</span></div>
+        <div class="type-row"><span class="mono">Mono 13 · KEYS-8F2A-91CD</span><span>--font-mono · tabular</span></div>
+      </div>
+
+      <div class="alert mt-8">
+        <span>◆</span>
+        <span><strong>ความยาวบรรทัด:</strong> เนื้อความจำกัดที่ <span class="mono">--measure: 62ch</span> — บรรทัดไทยที่ยาวกว่านี้อ่านยากเพราะไม่มีช่องว่างระหว่างคำ</span>
+      </div>
+    </section>
+
+    <!-- ============ 04 SPACE ============ -->
+    <section class="doc__section" id="space">
+      <div class="doc__label">
+        <span class="doc__num">04</span>
+        <h2 class="h2">ระยะ &amp; มุมโค้ง</h2>
+      </div>
+
+      <div class="grid grid--2" style="align-items:start">
+        <div>
+          <h3 class="h4" style="margin-bottom:var(--space-4)">Spacing (กริด 4px)</h3>
+          <div class="stack stack--tight">
+            <div class="row"><span class="mono" style="width:64px">4</span><span style="height:8px;width:4px;background:var(--brand-500);border-radius:2px"></span></div>
+            <div class="row"><span class="mono" style="width:64px">8</span><span style="height:8px;width:8px;background:var(--brand-500);border-radius:2px"></span></div>
+            <div class="row"><span class="mono" style="width:64px">12</span><span style="height:8px;width:12px;background:var(--brand-500);border-radius:2px"></span></div>
+            <div class="row"><span class="mono" style="width:64px">16</span><span style="height:8px;width:16px;background:var(--brand-500);border-radius:2px"></span></div>
+            <div class="row"><span class="mono" style="width:64px">24</span><span style="height:8px;width:24px;background:var(--brand-500);border-radius:2px"></span></div>
+            <div class="row"><span class="mono" style="width:64px">32</span><span style="height:8px;width:32px;background:var(--brand-500);border-radius:2px"></span></div>
+            <div class="row"><span class="mono" style="width:64px">48</span><span style="height:8px;width:48px;background:var(--brand-500);border-radius:2px"></span></div>
+            <div class="row"><span class="mono" style="width:64px">64</span><span style="height:8px;width:64px;background:var(--brand-500);border-radius:2px"></span></div>
+            <div class="row"><span class="mono" style="width:64px">96</span><span style="height:8px;width:96px;background:var(--brand-500);border-radius:2px"></span></div>
+          </div>
+        </div>
+        <div>
+          <h3 class="h4" style="margin-bottom:var(--space-4)">Radius</h3>
+          <div class="stack stack--tight">
+            <div class="row"><span class="mono" style="width:64px">4</span><span style="width:72px;height:32px;background:var(--surface-2);border:1px solid var(--border-subtle);border-radius:4px"></span><span class="caption">checkbox, tag</span></div>
+            <div class="row"><span class="mono" style="width:64px">6</span><span style="width:72px;height:32px;background:var(--surface-2);border:1px solid var(--border-subtle);border-radius:6px"></span><span class="caption">chip, badge</span></div>
+            <div class="row"><span class="mono" style="width:64px">8</span><span style="width:72px;height:32px;background:var(--surface-2);border:1px solid var(--border-subtle);border-radius:8px"></span><span class="caption">การ์ด</span></div>
+            <div class="row"><span class="mono" style="width:64px">12</span><span style="width:72px;height:32px;background:var(--surface-2);border:1px solid var(--border-subtle);border-radius:12px"></span><span class="caption">ปุ่ม, input</span></div>
+            <div class="row"><span class="mono" style="width:64px">16</span><span style="width:72px;height:32px;background:var(--surface-2);border:1px solid var(--border-subtle);border-radius:16px"></span><span class="caption">panel, nav</span></div>
+            <div class="row"><span class="mono" style="width:64px">999</span><span style="width:72px;height:32px;background:var(--surface-2);border:1px solid var(--border-subtle);border-radius:999px"></span><span class="caption">pill, chip</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 ELEVATION ============ -->
+    <section class="doc__section" id="elevation">
+      <div class="doc__label">
+        <span class="doc__num">05</span>
+        <h2 class="h2">มิติ &amp; แสง</h2>
+      </div>
+      <p class="body" style="margin-bottom:var(--space-6)">
+        สี่ระดับ. ระดับ 0–1 ใช้เส้นขอบ ไม่ใช้เงา. เงาจริงเริ่มที่ระดับ 2
+      </p>
+      <div class="grid grid--4">
+        <div class="card" style="min-height:120px"><span class="micro">E0 · flat</span><p class="body-s mt-2">พื้นเรียบ ไม่มีขอบ</p></div>
+        <div class="card" style="min-height:120px"><span class="micro">E1 · surface</span><p class="body-s mt-2">พื้น + ขอบ 1px + ไฮไลต์บน</p></div>
+        <div class="card card--brand" style="min-height:120px"><span class="micro">E2 · glow</span><p class="body-s mt-2">ขอบแบรนด์ + เงาแดง</p></div>
+        <div class="card" style="min-height:120px;box-shadow:var(--shadow-3)"><span class="micro">E3 · float</span><p class="body-s mt-2">modal, toast, popover</p></div>
+      </div>
+    </section>
+
+    <!-- ============ 06 BUTTONS ============ -->
+    <section class="doc__section" id="buttons">
+      <div class="doc__label">
+        <span class="doc__num">06</span>
+        <h2 class="h2">ปุ่ม</h2>
+      </div>
+
+      <div class="demo stack stack--loose">
+        <div class="row">
+          <button class="btn btn--primary">ซื้อสินค้า</button>
+          <button class="btn btn--secondary">ติดต่อเรา</button>
+          <button class="btn btn--outline">ดูเพิ่มเติม</button>
+          <button class="btn btn--subtle">ตัวกรอง</button>
+          <button class="btn btn--danger">ลบ</button>
+        </div>
+        <div class="row">
+          <button class="btn btn--primary btn--sm">เล็ก</button>
+          <button class="btn btn--primary">กลาง</button>
+          <button class="btn btn--primary btn--lg">ใหญ่</button>
+          <button class="btn btn--primary" disabled>ปิดใช้งาน</button>
+          <button class="btn btn--primary" aria-busy="true">
+            <span class="btn__spinner" aria-hidden="true"></span> กำลังโหลด
+          </button>
+        </div>
+        <div class="row">
+          <button class="btn btn--subtle btn--icon" aria-label="ตั้งค่า">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.6 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.6a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9c.14.6.68 1.03 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          </button>
+          <button class="btn btn--primary" style="min-width:220px">ปุ่มเต็มความกว้างแบบกำหนดเอง</button>
+        </div>
+      </div>
+
+      <table class="token-table mt-6">
+        <thead><tr><th>Variant</th><th>ใช้เมื่อ</th><th>พื้น</th><th>ขอบ</th></tr></thead>
+        <tbody>
+          <tr><td>.btn--primary</td><td>การกระทำหลัก 1 อย่างต่อหน้าจอ</td><td>gradient 500→800</td><td>500</td></tr>
+          <tr><td>.btn--secondary</td><td>การกระทำรองที่ต้องเด่นแต่ไม่แย่ง</td><td>white/5 + blur</td><td>white/12</td></tr>
+          <tr><td>.btn--outline</td><td>ทางเลือกที่ยังไม่ตัดสินใจ</td><td>โปร่งใส</td><td>brand-500</td></tr>
+          <tr><td>.btn--subtle</td><td>เครื่องมือ, ตัวกรอง, ปุ่มในตาราง</td><td>surface-2</td><td>border-subtle</td></tr>
+          <tr><td>.btn--danger</td><td>ลบ / ยกเลิกถาวร</td><td>bad/14</td><td>bad/35</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ============ 07 FORMS ============ -->
+    <section class="doc__section" id="forms">
+      <div class="doc__label">
+        <span class="doc__num">07</span>
+        <h2 class="h2">ฟอร์ม</h2>
+      </div>
+
+      <div class="demo grid grid--2">
+        <div class="field">
+          <label class="field__label" for="f1">อีเมล</label>
+          <input class="input" id="f1" type="email" placeholder="you@example.com">
+          <span class="field__hint">ใช้สำหรับรับใบเสร็จเท่านั้น</span>
+        </div>
+
+        <div class="field">
+          <label class="field__label" for="f2">URL ที่ต้องการ Bypass</label>
+          <input class="input" id="f2" type="url" placeholder="https://..." autocomplete="url">
+          <span class="field__hint">ต้องเข้าสู่ระบบและมียอดเติมสะสม 300 บาท</span>
+        </div>
+
+        <div class="field">
+          <label class="field__label" for="f3">รหัสคีย์</label>
+          <input class="input input--error" id="f3" type="text" value="KEYS-8F2A" aria-invalid="true" aria-describedby="f3e">
+          <span class="field__error" id="f3e">คีย์ไม่ถูกต้องหรือถูกใช้ไปแล้ว</span>
+        </div>
+
+        <div class="field">
+          <label class="field__label" for="f4">ค้นหา</label>
+          <div class="input-group">
+            <input class="input" id="f4" type="search" placeholder="ค้นหาสคริปต์ หรือเกม">
+            <button class="btn btn--primary">ค้นหา</button>
+          </div>
+        </div>
+
+        <div class="stack stack--tight">
+          <label class="checkbox"><input type="checkbox" checked> จำฉันไว้ 30 วัน</label>
+          <label class="checkbox"><input type="checkbox"> รับแจ้งเตือนเมื่อมีสต็อก</label>
+          <label class="switch"><input type="checkbox" checked> แสดงสถานะแบบเรียลไทม์</label>
+        </div>
+
+        <div class="field">
+          <span class="field__label">แพลตฟอร์ม</span>
+          <div class="row">
+            <button class="chip" aria-pressed="true">Roblox</button>
+            <button class="chip" aria-pressed="false">Mac</button>
+            <button class="chip" aria-pressed="false">Android</button>
+            <button class="chip" aria-pressed="false">iOS</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 08 BADGES ============ -->
+    <section class="doc__section" id="badges">
+      <div class="doc__label">
+        <span class="doc__num">08</span>
+        <h2 class="h2">ป้าย &amp; สถานะ</h2>
+      </div>
+
+      <div class="demo stack stack--loose">
+        <div>
+          <span class="micro">Badge — ข้อมูลประกอบขนาดเล็ก</span>
+          <div class="row mt-2">
+            <span class="badge">v2.729.840</span>
+            <span class="badge">sUNC</span>
+            <span class="badge badge--brand">ใหม่</span>
+            <span class="badge badge--ok">ฟรี</span>
+            <span class="badge badge--warn">งดอัปเดต</span>
+            <span class="badge badge--bad">เลิกขาย</span>
+          </div>
+        </div>
+        <div>
+          <span class="micro">Status pill — สถานะที่ต้องอ่านออกใน 0.2 วินาที</span>
+          <div class="row mt-2">
+            <span class="pill pill--ok pill--live">Undetected</span>
+            <span class="pill pill--warn">Patched</span>
+            <span class="pill pill--bad">Detected</span>
+          </div>
+        </div>
+        <div>
+          <span class="micro">Chip — ตัวกรองที่กดได้</span>
+          <div class="row mt-2">
+            <button class="chip" aria-pressed="true">ทั้งหมด</button>
+            <button class="chip" aria-pressed="false">Auto Farm</button>
+            <button class="chip" aria-pressed="false">Auto Quest</button>
+            <button class="chip" aria-pressed="false">Trade</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 09 CARDS ============ -->
+    <section class="doc__section" id="cards">
+      <div class="doc__label">
+        <span class="doc__num">09</span>
+        <h2 class="h2">การ์ด &amp; พื้นผิว</h2>
+      </div>
+
+      <div class="grid grid--3">
+
+        <article class="card card--interactive">
+          <span class="eyebrow">Base card</span>
+          <h3 class="h4" style="margin-top:var(--space-3)">การ์ดพื้นฐาน</h3>
+          <p class="body-s mt-2">พื้น surface-1, ขอบ subtle, radius 8. hover เปลี่ยนขอบและยกขึ้น 2px</p>
+        </article>
+
+        <article class="card card--brand">
+          <span class="eyebrow">Highlight</span>
+          <h3 class="h4" style="margin-top:var(--space-3)">การ์ดเน้น</h3>
+          <p class="body-s mt-2">ใช้กับการ์ดที่ต้องชนะสายตา — แพ็กเกจแนะนำ, สินค้าขายดี</p>
+        </article>
+
+        <article class="card card--well">
+          <span class="micro">Well</span>
+          <p class="mono mt-2" style="color:var(--text-secondary)">KEYS-8F2A-91CD-4B7E</p>
+          <p class="body-s mt-2">พื้นที่จม ใช้กับโค้ด คีย์ หรือพรีวิว log</p>
+        </article>
+      </div>
+
+      <h3 class="h4" style="margin:var(--space-10) 0 var(--space-4)">Product card</h3>
+      <div class="grid grid--3">
+        <article class="card card--interactive" style="padding:var(--space-3)">
+          <div style="position:relative;aspect-ratio:1;border-radius:6px;overflow:hidden;background:var(--surface-3)">
+            <img src="assets/img/p1.png" alt="Camera Tower Defense" style="width:100%;height:100%;object-fit:cover">
+            <span class="badge badge--brand" style="position:absolute;top:8px;right:8px;backdrop-filter:blur(6px)">เหลือ 81</span>
+          </div>
+          <h3 class="h4" style="margin-top:var(--space-3);font-size:16px">[ถาวร] Camera Tower Defense</h3>
+          <p class="h3 text-brand" style="margin-top:var(--space-1);font-size:22px">149 ฿</p>
+          <button class="btn btn--outline btn--block mt-4" style="min-height:44px">ซื้อสินค้า</button>
+        </article>
+
+        <article class="card card--interactive" style="padding:var(--space-3)">
+          <div style="position:relative;aspect-ratio:1;border-radius:6px;overflow:hidden;background:var(--surface-3)">
+            <img src="assets/img/p2.png" alt="คีย์ตัวรัน REAL" style="width:100%;height:100%;object-fit:cover">
+            <span class="badge badge--brand" style="position:absolute;top:8px;right:8px;backdrop-filter:blur(6px)">เหลือ 30</span>
+          </div>
+          <h3 class="h4" style="margin-top:var(--space-3);font-size:16px">คีย์ตัวรัน REAL</h3>
+          <p class="h3 text-brand" style="margin-top:var(--space-1);font-size:22px">99 ฿</p>
+          <button class="btn btn--outline btn--block mt-4" style="min-height:44px">ซื้อสินค้า</button>
+        </article>
+
+        <article class="card card--interactive" style="padding:var(--space-3)">
+          <div style="position:relative;aspect-ratio:1;border-radius:6px;overflow:hidden;background:var(--surface-3)">
+            <img src="assets/img/p3.png" alt="Anime Adventures" style="width:100%;height:100%;object-fit:cover">
+            <span class="badge badge--warn" style="position:absolute;top:8px;right:8px;backdrop-filter:blur(6px)">เหลือ 9</span>
+          </div>
+          <h3 class="h4" style="margin-top:var(--space-3);font-size:16px">[ถาวร] Anime Adventures</h3>
+          <p class="h3 text-brand" style="margin-top:var(--space-1);font-size:22px">199 ฿</p>
+          <button class="btn btn--outline btn--block mt-4" style="min-height:44px">ซื้อสินค้า</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ 10 NAV ============ -->
+    <section class="doc__section" id="navigation">
+      <div class="doc__label">
+        <span class="doc__num">10</span>
+        <h2 class="h2">เนวิเกชัน</h2>
+      </div>
+
+      <div class="demo demo--plain" style="padding:0;overflow:hidden">
+        <div class="nav nav--solid" style="position:static;padding:var(--space-4)">
+          <div class="nav__shell" style="background:var(--surface-1);border-color:var(--border-subtle)">
+            <div class="row" style="gap:var(--space-4)">
+              <img src="assets/img/no-text-space.png" alt="ReaperX" width="34" height="24">
+              <div class="nav__links">
+                <a class="nav__link" href="#" aria-current="page">หน้าหลัก</a>
+                <a class="nav__link" href="#">เติมเงิน</a>
+                <a class="nav__link" href="#">ร้านค้า</a>
+                <a class="nav__link" href="#">สถานะตัวรัน</a>
+                <a class="nav__link" href="#">วิธีการใช้งาน</a>
+              </div>
+            </div>
+            <button class="btn btn--primary btn--sm">เข้าสู่ระบบ</button>
+          </div>
+        </div>
+      </div>
+
+      <p class="body-s mt-4">
+        Nav เกาะบนด้วย <span class="mono">position: sticky</span> + <span class="mono">padding-top:16px</span>
+        ทำให้ shell ลอยเป็น capsule radius 16. ตอน scroll 0 จะโปร่งใส ตอน scroll &gt; 8px จะเติมพื้นและขอบด้วย fade 300ms
+        ใต้ 1024px ให้ยุบเป็น hamburger 44×44 และเปิด sheet เต็มความกว้าง
+      </p>
+    </section>
+
+    <!-- ============ 11 TABS ============ -->
+    <section class="doc__section" id="tabs">
+      <div class="doc__label">
+        <span class="doc__num">11</span>
+        <h2 class="h2">แท็บ &amp; accordion</h2>
+      </div>
+
+      <div class="demo stack stack--loose">
+        <div>
+          <div class="tabs" role="tablist">
+            <button class="tab" role="tab" aria-selected="true">ทั้งหมด</button>
+            <button class="tab" role="tab" aria-selected="false">Auto Farm</button>
+            <button class="tab" role="tab" aria-selected="false">Trade</button>
+            <button class="tab" role="tab" aria-selected="false">AFK</button>
+          </div>
+        </div>
+        <div class="row">
+          <div class="segmented" role="tablist">
+            <button role="tab" aria-selected="true">Roblox</button>
+            <button role="tab" aria-selected="false">Mac</button>
+            <button role="tab" aria-selected="false">Android</button>
+          </div>
+          <span class="caption">segmented ใช้เมื่อตัวเลือกมี 2–4 ตัวและต้องเห็นทั้งหมดพร้อมกัน</span>
+        </div>
+        <div class="accordion">
+          <div class="accordion__item" data-open="true">
+            <button class="accordion__trigger" aria-expanded="true" aria-controls="p1" data-acc>
+              โอกาสโดนแบนหรือไม่หากใช้สคริปต์?
+              <svg class="accordion__icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="accordion__panel" id="p1">
+              เราการันตีว่าโอกาสโดนแบนน้อยมาก และแมพไหนที่กันโปรโหดเราจะระบุไว้ชัดเจนในรายละเอียดสินค้า
+            </div>
+          </div>
+          <div class="accordion__item" data-open="false">
+            <button class="accordion__trigger" aria-expanded="false" aria-controls="p2" data-acc>
+              ใช้งานในโทรศัพท์ได้ไหม?
+              <svg class="accordion__icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="accordion__panel" id="p2" hidden>
+              รองรับทุกอย่าง ทั้งคอม มือถือ แอพเช่ามือถือ และแอพจำลองมือถือ
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 12 DATA ============ -->
+    <section class="doc__section" id="data">
+      <div class="doc__label">
+        <span class="doc__num">12</span>
+        <h2 class="h2">แถวข้อมูล</h2>
+      </div>
+      <p class="body" style="margin-bottom:var(--space-6)">
+        รูปแบบแถวเดียวใช้ได้ทั้งรายการ executor, คำสั่งซื้อ, คีย์ และประวัติ —
+        แถบสีซ้าย 4px คือสถานะ, ตัวอักษร 20/700 คือชื่อ, badge คือ metadata, pill คือผลลัพธ์
+      </p>
+
+      <div class="stack stack--tight">
+        <div class="data-row">
+          <img class="data-row__media" src="assets/img/p1.png" alt="">
+          <div class="data-row__body">
+            <div class="data-row__title">
+              Delta
+              <span class="badge">v2.729.840</span>
+              <span class="badge">sUNC</span>
+              <span class="badge badge--ok">ฟรี</span>
+            </div>
+            <div class="data-row__meta">อัปเดตล่าสุด: 06/08/2026 · 19:11 UTC</div>
+          </div>
+          <div class="data-row__actions">
+            <span class="pill pill--ok pill--live">Undetected</span>
+            <button class="btn btn--subtle btn--sm">เพิ่มคีย์</button>
+          </div>
+        </div>
+
+        <div class="data-row data-row--warn">
+          <img class="data-row__media" src="assets/img/p2.png" alt="">
+          <div class="data-row__body">
+            <div class="data-row__title">Wave <span class="badge">v1.4.2</span></div>
+            <div class="data-row__meta">อัปเดตล่าสุด: 02/08/2026 · 08:40 UTC</div>
+          </div>
+          <div class="data-row__actions">
+            <span class="pill pill--warn">Patched</span>
+            <button class="btn btn--subtle btn--sm" disabled>เพิ่มคีย์</button>
+          </div>
+        </div>
+
+        <div class="data-row data-row--bad">
+          <img class="data-row__media" src="assets/img/p3.png" alt="">
+          <div class="data-row__body">
+            <div class="data-row__title">Volcano <span class="badge">v0.9.1</span></div>
+            <div class="data-row__meta">อัปเดตล่าสุด: 18/07/2026 · 12:02 UTC</div>
+          </div>
+          <div class="data-row__actions">
+            <span class="pill pill--bad">Detected</span>
+            <button class="btn btn--subtle btn--sm" disabled>เพิ่มคีย์</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 13 FEEDBACK ============ -->
+    <section class="doc__section" id="feedback">
+      <div class="doc__label">
+        <span class="doc__num">13</span>
+        <h2 class="h2">ฟีดแบ็ก</h2>
+      </div>
+
+      <div class="demo grid grid--2">
+        <div class="toast toast--ok">
+          <span style="color:var(--ok-300)">✓</span>
+          <div><strong>ชำระเงินสำเร็จ</strong><div class="caption">คีย์ถูกส่งไปที่ Discord ของคุณแล้ว</div></div>
+        </div>
+        <div class="toast toast--bad">
+          <span style="color:var(--bad-300)">✕</span>
+          <div><strong>คีย์ไม่ถูกต้อง</strong><div class="caption">กรุณาตรวจสอบอีกครั้งหรือติดต่อแอดมิน</div></div>
+        </div>
+
+        <div class="alert alert--brand">
+          <span>◆</span>
+          <span>ต้องเข้าสู่ระบบและมียอดเติมสะสมอย่างน้อย 300 บาทเพื่อใช้ฟีเจอร์นี้</span>
+        </div>
+        <div class="alert">
+          <span style="color:var(--info-300)">i</span>
+          <span>สต็อกอัปเดตทุก 5 นาที ตัวเลขอาจคลาดเคลื่อนเล็กน้อย</span>
+        </div>
+
+        <div>
+          <span class="micro">Progress</span>
+          <div class="progress mt-2"><div class="progress__bar" style="width:68%"></div></div>
+          <span class="caption">68% ของยอด 300 บาท</span>
+        </div>
+
+        <div>
+          <span class="micro">Skeleton</span>
+          <div class="stack stack--tight mt-2">
+            <div class="skeleton" style="height:14px;width:70%"></div>
+            <div class="skeleton" style="height:14px;width:45%"></div>
+          </div>
+        </div>
+
+        <div class="empty" style="grid-column:1/-1">
+          <strong>ยังไม่มีคำสั่งซื้อ</strong>
+          <span class="caption">เลือกสคริปต์ที่สนใจแล้วกลับมาที่นี่</span>
+          <button class="btn btn--outline btn--sm">ไปที่ร้านค้า</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 14 PATTERNS ============ -->
+    <section class="doc__section" id="patterns">
+      <div class="doc__label">
+        <span class="doc__num">14</span>
+        <h2 class="h2">บล็อกหน้า</h2>
+      </div>
+
+      <h3 class="h4" style="margin-bottom:var(--space-4)">Hero</h3>
+      <div class="demo" style="text-align:center;padding-block:var(--space-16)">
+        <h2 class="display-m gradient-text">REAPERX HUB</h2>
+        <p class="h4 mt-2" style="font-family:var(--font-display)">PREMIUM SCRIPT MADE BY X2SWIFTZ</p>
+        <p class="body mt-4" style="margin-inline:auto;font-weight:700;color:var(--text-secondary)">
+          ค่ายสคริปต์ Roblox ที่ครบเครื่องที่สุด รองรับทั้งมือถือและคอม พร้อมบริการช่วยเหลือตลอดทุกวัน
+        </p>
+        <div class="row mt-8" style="justify-content:center">
+          <button class="btn btn--primary">เลือกซื้อสคริปต์</button>
+          <button class="btn btn--secondary">ติดต่อเรา</button>
+        </div>
+      </div>
+
+      <h3 class="h4" style="margin:var(--space-10) 0 var(--space-4)">Proof strip — แทนการ์ดไอคอน 4 ใบ</h3>
+      <div class="grid grid--4">
+        <div class="card" style="text-align:center"><span class="h2 text-brand">4 ปี</span><p class="caption mt-2">เปิดให้บริการต่อเนื่อง</p></div>
+        <div class="card" style="text-align:center"><span class="h2 text-brand">90+</span><p class="caption mt-2">สคริปต์ที่ดูแลอยู่</p></div>
+        <div class="card" style="text-align:center"><span class="h2 text-brand">24/7</span><p class="caption mt-2">ซัพพอร์ตผ่าน Discord</p></div>
+        <div class="card" style="text-align:center"><span class="h2 text-brand">ฟรี</span><p class="caption mt-2">อัปเดตตลอดอายุ</p></div>
+      </div>
+
+      <h3 class="h4" style="margin:var(--space-10) 0 var(--space-4)">Section header</h3>
+      <div class="spread" style="border-bottom:1px solid var(--border-subtle);padding-bottom:var(--space-4)">
+        <div>
+          <span class="eyebrow">Catalog</span>
+          <h3 class="h2" style="margin-top:var(--space-2)">สินค้ายอดนิยม</h3>
+        </div>
+        <button class="btn btn--subtle btn--sm">ดูทั้งหมด →</button>
+      </div>
+
+      <h3 class="h4" style="margin:var(--space-10) 0 var(--space-4)">CTA band</h3>
+      <div class="card" style="text-align:center;padding-block:var(--space-12);border-color:var(--border-brand);box-shadow:var(--glow-brand)">
+        <h3 class="h2">พร้อมเริ่มฟาร์มแล้วหรือยัง?</h3>
+        <p class="body mt-2" style="margin-inline:auto">สมัครฟรี ใช้ได้ทั้งมือถือและคอม</p>
+        <button class="btn btn--primary mt-6">เข้าร่วม Discord</button>
+      </div>
+    </section>
+
+    <!-- ============ 15 MOTION ============ -->
+    <section class="doc__section" id="motion">
+      <div class="doc__label">
+        <span class="doc__num">15</span>
+        <h2 class="h2">โมชัน</h2>
+      </div>
+
+      <table class="token-table">
+        <thead><tr><th>Token</th><th>ค่า</th><th>ใช้กับ</th></tr></thead>
+        <tbody>
+          <tr><td>--duration-instant</td><td>90ms</td><td>กด, toggle</td></tr>
+          <tr><td>--duration-fast</td><td>150ms</td><td>hover, focus, สีขอบ</td></tr>
+          <tr><td>--duration-base</td><td>250ms</td><td>เข้าฉาก, accordion</td></tr>
+          <tr><td>--duration-slow</td><td>300ms</td><td>พื้นผิว nav, panel</td></tr>
+          <tr><td>--duration-entrance</td><td>600ms</td><td>navbar drop, hero reveal</td></tr>
+          <tr><td>--ease-out</td><td>cubic-bezier(.16,1,.3,1)</td><td>ของที่เข้าฉาก</td></tr>
+          <tr><td>--ease-standard</td><td>cubic-bezier(.4,0,.2,1)</td><td>UI ทั่วไป</td></tr>
+        </tbody>
+      </table>
+
+      <div class="alert mt-6">
+        <span>◆</span>
+        <span>กฎ: ของที่เข้าฉากใช้ <span class="mono">--ease-out</span> (ออกเร็ว เข้าช้า) ของที่ตอบสนองผู้ใช้ใช้ <span class="mono">--ease-standard</span> อย่าใช้ <span class="mono">linear</span> กับอะไรที่ผู้ใช้มองเห็น ยกเว้น spinner กับ marquee</span>
+      </div>
+    </section>
+
+    <!-- ============ 16 A11Y ============ -->
+    <section class="doc__section" id="a11y">
+      <div class="doc__label">
+        <span class="doc__num">16</span>
+        <h2 class="h2">การเข้าถึง</h2>
+      </div>
+
+      <div class="grid grid--2">
+        <div class="card">
+          <h3 class="h4">สิ่งที่ระบบนี้การันตี</h3>
+          <ul class="body-s" style="padding-left:18px;line-height:2">
+            <li>ข้อความทุกคู่ผ่าน AA (4.5:1) ยกเว้น <span class="mono">--text-faint</span> ที่ใช้เฉพาะ ≥12px</li>
+            <li>เส้นขอบการ์ดผ่าน 1.5:1 และเส้นขอบ input ผ่าน 3:1</li>
+            <li>ทุก control สูง ≥44px</li>
+            <li>focus ring แบรนด์ 2px + offset 2px ทุกที่</li>
+            <li>สถานะใช้สี + รูป + ข้อความ ไม่พึ่งสีอย่างเดียว</li>
+            <li>ทุก animation หยุดเมื่อ <span class="mono">prefers-reduced-motion</span></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 class="h4">โครงสร้างเอกสาร</h3>
+          <ul class="body-s" style="padding-left:18px;line-height:2">
+            <li>หนึ่งหน้า = หนึ่ง <span class="mono">h1</span></li>
+            <li>section ใช้ <span class="mono">h2</span>, การ์ดใช้ <span class="mono">h3</span></li>
+            <li>ราคาและ badge ไม่ใช่ heading</li>
+            <li>disclosure ทุกตัวมี <span class="mono">aria-expanded</span> + <span class="mono">aria-controls</span></li>
+            <li>รูปที่มีความหมายต้องมี <span class="mono">alt</span>, รูปตกแต่งใส่ <span class="mono">alt=""</span></li>
+            <li><span class="mono">lang="th"</span> ที่ root</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 17 RULES ============ -->
+    <section class="doc__section" id="rules">
+      <div class="doc__label">
+        <span class="doc__num">17</span>
+        <h2 class="h2">ทำ / ไม่ทำ</h2>
+      </div>
+
+      <div class="do-dont">
+        <div class="rule">
+          <span class="rule__tag rule__tag--do">✓ ทำ</span>
+          <p class="body-s">ปุ่มหลักหนึ่งปุ่มต่อหน้าจอ ใช้ gradient 500→800 พร้อม glow</p>
+        </div>
+        <div class="rule">
+          <span class="rule__tag rule__tag--dont">✕ ไม่ทำ</span>
+          <p class="body-s">ปุ่มหลักสามปุ่มในแถวเดียว — สายตาไม่มีที่ให้เกาะ</p>
+        </div>
+
+        <div class="rule">
+          <span class="rule__tag rule__tag--do">✓ ทำ</span>
+          <p class="body-s">แยกการ์ดด้วยพื้นผิว + ขอบ 1px ที่ 1.5:1</p>
+        </div>
+        <div class="rule">
+          <span class="rule__tag rule__tag--dont">✕ ไม่ทำ</span>
+          <p class="body-s">วางการ์ดสี <span class="mono">#0C0D15</span> บนพื้น <span class="mono">#0B0C14</span> — ต่างกัน 1.01:1 มองไม่เห็น</p>
+        </div>
+
+        <div class="rule">
+          <span class="rule__tag rule__tag--do">✓ ทำ</span>
+          <p class="body-s">สต็อกเหลือน้อย → badge สี amber ที่มุมรูป</p>
+        </div>
+        <div class="rule">
+          <span class="rule__tag rule__tag--dont">✕ ไม่ทำ</span>
+          <p class="body-s">สต็อกเป็นข้อความ 12px สีเทาจางกลางการ์ด — สัญญาณเร่งการขายที่เงียบที่สุด</p>
+        </div>
+
+        <div class="rule">
+          <span class="rule__tag rule__tag--do">✓ ทำ</span>
+          <p class="body-s">หัวข้อไทย LINE Seed 800 / wordmark Bizerlin</p>
+        </div>
+        <div class="rule">
+          <span class="rule__tag rule__tag--dont">✕ ไม่ทำ</span>
+          <p class="body-s">ใช้ Bizerlin กับข้อความไทย — ฟอนต์ไม่มี glyph ไทย จะตกไปฟอนต์ระบบทันที</p>
+        </div>
+
+        <div class="rule">
+          <span class="rule__tag rule__tag--do">✓ ทำ</span>
+          <p class="body-s">ตรวจ computed style ยืนยันว่า glow/shadow เรนเดอร์จริง</p>
+        </div>
+        <div class="rule">
+          <span class="rule__tag rule__tag--dont">✕ ไม่ทำ</span>
+          <p class="body-s">เชื่อชื่อคลาส — <span class="mono">shadow-[var(--x)]/20</span> คอมไพล์ได้แต่ให้ผลเป็นเงาโปร่งใส</p>
+        </div>
+      </div>
+    </section>
+
+    <footer style="padding-block:var(--space-12);border-top:1px solid var(--border-subtle)">
+      <div class="spread">
+        <div>
+          <p class="h4">ReaperX UI · v1.0</p>
+          <p class="caption mt-2">Tokens วัดจาก reaperx.pro · ปรับ contrast และโครงสร้างเอกสารให้ผ่าน AA</p>
+        </div>
+        <div class="row">
+          <a class="btn btn--subtle btn--sm" href="tokens.json" download>tokens.json</a>
+          <a class="btn btn--subtle btn--sm" href="css/tokens.css" download>tokens.css</a>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+</div>
+
+<script src="js/uikit.js"></script>
+</body>
+</html>

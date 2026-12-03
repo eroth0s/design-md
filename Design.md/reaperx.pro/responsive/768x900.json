@@ -1,0 +1,3269 @@
+{
+  "capturedAt": "2026-11-16T11:54:01+00:00",
+  "width": 768,
+  "height": 900,
+  "screenshot": "D:\\AProject\\2026\\Jail Header\\engagements\\reaperx.pro\\designmd-out\\reaperx.pro\\responsive\\768x900.png",
+  "probe": {
+    "capturedAt": "2026-11-16T11:54:00.709Z",
+    "url": "https://reaperx.pro/",
+    "viewport": {
+      "width": 768,
+      "height": 900,
+      "dpr": 1
+    },
+    "document": {
+      "width": 768,
+      "height": 7738,
+      "horizontalOverflow": false
+    },
+    "nav": {
+      "rect": [
+        0,
+        0,
+        768,
+        83.5
+      ],
+      "display": "flex",
+      "position": "fixed",
+      "visibleLinks": 7,
+      "links": [
+        "",
+        "หน้าหลัก",
+        "เติมเงิน",
+        "ร้านค้า",
+        "สถานะตัวรัน",
+        "วิธีการใช้งาน",
+        "เข้าสู่ระบบ"
+      ]
+    },
+    "body": {
+      "background": "rgb(11, 12, 20)",
+      "color": "rgb(11, 12, 20)",
+      "fontSize": "16px",
+      "fontFamily": "Arial, Helvetica, sans-serif"
+    },
+    "sections": [
+      {
+        "tag": "footer",
+        "cls": "group/footer relative w-full overflow-hidden border-t border-white/7.5 bg-[#0b0c14] text-white line-regular",
+        "rect": [
+          0,
+          7274.7,
+          768,
+          463.6
+        ],
+        "display": "block",
+        "grid": "none",
+        "gap": "normal",
+        "padding": "0px",
+        "overflow": "hidden"
+      }
+    ],
+    "gridCandidates": [
+      {
+        "cls": "absolute inset-0 z-0 pointer-events-none bg-grid opacity-30",
+        "rect": [
+          0,
+          0,
+          768,
+          900
+        ],
+        "columns": "none",
+        "gap": "normal"
+      },
+      {
+        "cls": "relative z-10 w-full h-full grid grid-col-6 transition-all text-black text-3xl flbex flex-col items-center justify-center line-regular",
+        "rect": [
+          0,
+          0,
+          768,
+          900
+        ],
+        "columns": "768px",
+        "gap": "normal"
+      },
+      {
+        "cls": "flex items-center grid grid-cols-7 justify-end h-full flex-col gap-1 | lg:py-32 xl:py-42 py-4 | lg:pl-32 xl:pl-42 pl-4 | lg:pr-32 xl:pr-24 p",
+        "rect": [
+          0,
+          0,
+          768,
+          900
+        ],
+        "columns": "101.703px 101.703px 101.703px 101.703px 101.703px 101.703px 101.703px",
+        "gap": "4px"
+      },
+      {
+        "cls": "flex items-start justify-center grid lg:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4 grid-cols-1 gap-8 w-fit transition-all",
+        "rect": [
+          54.8,
+          1116,
+          658.5,
+          1133.3
+        ],
+        "columns": "658.453px",
+        "gap": "32px"
+      },
+      {
+        "cls": "grid grid-rows-5 flex flex-col items-center justify-center w-full h-full left-5",
+        "rect": [
+          87.8,
+          1149,
+          592.5,
+          193.3
+        ],
+        "columns": "502.297px",
+        "gap": "normal"
+      },
+      {
+        "cls": "grid grid-rows-5 flex flex-col items-center justify-center w-full h-full left-5",
+        "rect": [
+          87.8,
+          1440.3,
+          592.5,
+          193.3
+        ],
+        "columns": "175.75px",
+        "gap": "normal"
+      },
+      {
+        "cls": "grid grid-rows-5 flex flex-col items-center justify-center w-full h-full left-5",
+        "rect": [
+          87.8,
+          1731.7,
+          592.5,
+          193.3
+        ],
+        "columns": "592.453px",
+        "gap": "normal"
+      },
+      {
+        "cls": "grid grid-rows-5 flex flex-col items-center justify-center w-full h-full left-5",
+        "rect": [
+          87.8,
+          2023,
+          592.5,
+          193.3
+        ],
+        "columns": "377.484px",
+        "gap": "normal"
+      },
+      {
+        "cls": "flex items-center justify-center gap-6 w-full grid xl:grid-cols-4 2xl:grid-cols-6 lg:grid-cols-3 grid-cols-2",
+        "rect": [
+          16,
+          3496.7,
+          736,
+          1004
+        ],
+        "columns": "356px 356px",
+        "gap": "24px"
+      },
+      {
+        "cls": "flex items-center justify-center grid lg:grid-cols-3 xl:grid-cols-3 grid-cols-1 w-full gap-8",
+        "rect": [
+          16,
+          4740.7,
+          736,
+          984
+        ],
+        "columns": "736px",
+        "gap": "32px"
+      },
+      {
+        "cls": "absolute inset-0 bg-grid opacity-20 pointer-events-none",
+        "rect": [
+          0,
+          7275.7,
+          768,
+          462.6
+        ],
+        "columns": "none",
+        "gap": "normal"
+      },
+      {
+        "cls": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10",
+        "rect": [
+          24,
+          7307.7,
+          720,
+          309.6
+        ],
+        "columns": "340px 340px",
+        "gap": "40px"
+      }
+    ],
+    "cards": [
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          -148,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          284,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          716,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          1148,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          1580,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          2012,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          2444,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          2876,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          3308,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          3740,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          4172,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          4604,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          5036,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          5468,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          5900,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          6332,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          6764,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          7196,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          7628,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          8060,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          8492,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          8924,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          9356,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          9788,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          10220,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          10652,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          11084,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          11516,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          11948,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          12380,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          12812,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          13244,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          13676,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          14108,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          14540,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          14972,
+          6420.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          -3892,
+          6598.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          -3460,
+          6598.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          -3028,
+          6598.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          -2596,
+          6598.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          -2164,
+          6598.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          -1732,
+          6598.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          -1300,
+          6598.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          -868,
+          6598.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          -436,
+          6598.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          -4,
+          6598.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          428,
+          6598.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          860,
+          6598.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          1292,
+          6598.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          1724,
+          6598.7,
+          400,
+          154
+        ],
+        "radius": "8px"
+      }
+    ],
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "REAPERX HUB",
+        "rect": [
+          16,
+          313,
+          736,
+          60
+        ],
+        "fontSize": "60px",
+        "lineHeight": "60px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "PREMIUM SCRIPT MADE BY X2SWIFTZ",
+        "rect": [
+          16,
+          373,
+          736,
+          28
+        ],
+        "fontSize": "20px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "ค่ายสคริปต์ Roblox ที่ครบเครื่องที่สุด รองรับทั้งมือถือและคอม พร้อมบริการช่วยเหลือตลอดทุกวัน จบครบในที่เดียวทั้งสำหรับคน",
+        "rect": [
+          16,
+          401,
+          736,
+          64
+        ],
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "ทำไมต้องเลือกเรา?!",
+        "rect": [
+          236.9,
+          996,
+          294.3,
+          40
+        ],
+        "fontSize": "36px",
+        "lineHeight": "40px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "Undetected",
+        "rect": [
+          297.4,
+          1229,
+          173.2,
+          36
+        ],
+        "fontSize": "30px",
+        "lineHeight": "36px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "สคริปต์ของเราปลอดภัย ไม่เสี่ยงโดนแบน เกมไหนที่เสี่ยงโดนแบน เราไม่เอามาขาย!",
+        "rect": [
+          132.8,
+          1295.7,
+          502.3,
+          24
+        ],
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "Super Fast",
+        "rect": [
+          306,
+          1520.3,
+          155.9,
+          36
+        ],
+        "fontSize": "30px",
+        "lineHeight": "36px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "สคริปต์รันไว ลื่นไหลไม่มีแลค",
+        "rect": [
+          296.1,
+          1587,
+          175.8,
+          24
+        ],
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "High Quality",
+        "rect": [
+          291.9,
+          1811.7,
+          184.1,
+          36
+        ],
+        "fontSize": "30px",
+        "lineHeight": "36px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "สคริปต์คุณภาพสูง บัคน้อย ใช้งานเสถียร เพราะเรามีประสบการณ์ด้านโปร Roblox มากกว่า 5 ปี",
+        "rect": [
+          87.8,
+          1878.3,
+          592.5,
+          24
+        ],
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "24/7 Support",
+        "rect": [
+          287.1,
+          2103,
+          193.8,
+          36
+        ],
+        "fontSize": "30px",
+        "lineHeight": "36px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "ทีมงานพร้อมช่วยเหลือทุกวัน ตอบไว ไม่ปล่อยให้ลูกค้ารอนาน",
+        "rect": [
+          195.3,
+          2169.6,
+          377.5,
+          24
+        ],
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "วิดีโอที่แนะนำ",
+        "rect": [
+          285.2,
+          2345.3,
+          197.7,
+          40
+        ],
+        "fontSize": "36px",
+        "lineHeight": "40px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h2",
+        "text": "Bypass Link",
+        "rect": [
+          279.5,
+          3082.7,
+          208.9,
+          40
+        ],
+        "fontSize": "36px",
+        "lineHeight": "40px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "สินค้ายอดนิยม",
+        "rect": [
+          16,
+          3441.7,
+          184.6,
+          36
+        ],
+        "fontSize": "30px",
+        "lineHeight": "36px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "ดูเพิ่มเติม",
+        "rect": [
+          684.1,
+          3447.7,
+          58.9,
+          24
+        ],
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "สต๊อก",
+        "rect": [
+          29,
+          3855.7,
+          29,
+          16
+        ],
+        "fontSize": "12px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "/ เหลือ 81 ชิ้น",
+        "rect": [
+          62,
+          3855.7,
+          63.5,
+          16
+        ],
+        "fontSize": "12px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "[ถาวร] Camera Tower Defense",
+        "rect": [
+          29,
+          3879.7,
+          231.9,
+          24
+        ],
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "149 บาท",
+        "rect": [
+          29,
+          3903.7,
+          330,
+          24
+        ],
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "ซื้อสินค้า",
+        "rect": [
+          168.8,
+          3946.7,
+          50.4,
+          20
+        ],
+        "fontSize": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "สต๊อก",
+        "rect": [
+          409,
+          3855.7,
+          29,
+          16
+        ],
+        "fontSize": "12px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "/ เหลือ 30 ชิ้น",
+        "rect": [
+          442,
+          3855.7,
+          66.3,
+          16
+        ],
+        "fontSize": "12px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "คีย์ตัวรัน REAL",
+        "rect": [
+          409,
+          3879.7,
+          104.4,
+          24
+        ],
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "99 บาท",
+        "rect": [
+          409,
+          3903.7,
+          330,
+          24
+        ],
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "ซื้อสินค้า",
+        "rect": [
+          548.8,
+          3946.7,
+          50.4,
+          20
+        ],
+        "fontSize": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "สต๊อก",
+        "rect": [
+          29,
+          4369.7,
+          29,
+          16
+        ],
+        "fontSize": "12px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "/ เหลือ 9 ชิ้น",
+        "rect": [
+          62,
+          4369.7,
+          58.2,
+          16
+        ],
+        "fontSize": "12px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "[ถาวร] Anime Adventures",
+        "rect": [
+          29,
+          4393.7,
+          193.8,
+          24
+        ],
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "199 บาท",
+        "rect": [
+          29,
+          4417.7,
+          330,
+          24
+        ],
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "ซื้อสินค้า",
+        "rect": [
+          168.8,
+          4460.7,
+          50.4,
+          20
+        ],
+        "fontSize": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "ทีมผู้พัฒนาของเรา",
+        "rect": [
+          242.9,
+          4596.7,
+          282.2,
+          40
+        ],
+        "fontSize": "36px",
+        "lineHeight": "40px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "โดยทีมผู้พัฒนาของเรา มีความเชี่ยวชาญและประสบการณ์ในการทำสคริปต์ Roblox มาแล้วมากกว่า 4 ปี",
+        "rect": [
+          60.8,
+          4652.7,
+          646.5,
+          24
+        ],
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "Founder, Full Stack Developer",
+        "rect": [
+          273.9,
+          4925.7,
+          220.2,
+          24
+        ],
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "Full Stack Developer",
+        "rect": [
+          308,
+          5179.7,
+          152,
+          24
+        ],
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "Full Stack Developer",
+        "rect": [
+          308,
+          5433.7,
+          152,
+          24
+        ],
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "Full Stack Developer",
+        "rect": [
+          308,
+          5687.7,
+          152,
+          24
+        ],
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "คำถามที่พบบ่อย",
+        "rect": [
+          262.9,
+          5852.7,
+          242.3,
+          40
+        ],
+        "fontSize": "36px",
+        "lineHeight": "40px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "ทำไมต้องเลือกใช้เรา?",
+        "rect": [
+          29,
+          5953.7,
+          167.4,
+          28
+        ],
+        "fontSize": "20px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "เพราะเราเปิดขายมามากกว่า 4 ปี และมีแอดมินคอยช่วยเหลือคุณตลอดทุกวัน ตอบโจทย์กับคนรับฟาร์ม/ทำไก่ตันขาย/ฟาร์มเล่นเอง ใช้งาน",
+        "rect": [
+          29,
+          5969.7,
+          710,
+          56
+        ],
+        "fontSize": "18px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "ใช้งานในโทรศัพท์ได้ไหม?",
+        "rect": [
+          29,
+          6023.7,
+          193.4,
+          28
+        ],
+        "fontSize": "20px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "สคริปต์ของเรารองรับทุกอย่าง ไม่ว่าจะคอมพิวเตอร์, มือถือ, แอพเช่ามือถือ, แอพจำลองมือถือ",
+        "rect": [
+          29,
+          6053.7,
+          710,
+          28
+        ],
+        "fontSize": "18px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "ต้องใช้เงินเท่าไหร่ ในการเริ่มต้นซื้อโปร?",
+        "rect": [
+          29,
+          6093.7,
+          302.8,
+          28
+        ],
+        "fontSize": "20px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "เริ่มต้นเพียง 150 บาทต่อแมพ คุณเลือกแมพที่คุณสนใจซื้อมาและดูคลิปสอนใช้งานได้เลย หากมีคำถามตรงไหนสามารถเข้าดิสคอร์ดไปสอบถ",
+        "rect": [
+          29,
+          6109.7,
+          710,
+          56
+        ],
+        "fontSize": "18px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "โอกาสโดนแบนหรือไม่หากใช้สคริปต์เรา?",
+        "rect": [
+          29,
+          6163.7,
+          311,
+          28
+        ],
+        "fontSize": "20px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "เราการันตีว่าโอกาสโดนแบนน้อยมาก และแมพไหนที่กันโปรโหดเราจะเขียนระบุไว้ชัดเจนในรายละเอียดสินค้า เราขายแต่สคริปต์ที่คุณภาพ",
+        "rect": [
+          29,
+          6179.7,
+          710,
+          56
+        ],
+        "fontSize": "18px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "รีวิวจากผู้ใช้งาน",
+        "rect": [
+          263.7,
+          6332.7,
+          240.6,
+          40
+        ],
+        "fontSize": "36px",
+        "lineHeight": "40px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "ลูกค้าของเรา",
+        "rect": [
+          -75,
+          6445.7,
+          82.4,
+          24
+        ],
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "@gasby6076",
+        "rect": [
+          -75,
+          6469.7,
+          99.3,
+          24
+        ],
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "All Star Tower Defense X",
+        "rect": [
+          75.7,
+          6447.7,
+          159.3,
+          20
+        ],
+        "fontSize": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "ลูกค้าของเรา",
+        "rect": [
+          357,
+          6445.7,
+          82.4,
+          24
+        ],
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "@9un",
+        "rect": [
+          357,
+          6469.7,
+          44.1,
+          24
+        ],
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "All Star Tower Defense X",
+        "rect": [
+          507.7,
+          6447.7,
+          159.3,
+          20
+        ],
+        "fontSize": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "ลูกค้าของเรา",
+        "rect": [
+          789,
+          6445.7,
+          82.4,
+          24
+        ],
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "@nsax1408",
+        "rect": [
+          789,
+          6469.7,
+          88.5,
+          24
+        ],
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "All Star Tower Defense X",
+        "rect": [
+          939.7,
+          6447.7,
+          159.3,
+          20
+        ],
+        "fontSize": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "ลูกค้าของเรา",
+        "rect": [
+          1221,
+          6445.7,
+          82.4,
+          24
+        ],
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "@hamaihy_gemu5656",
+        "rect": [
+          1221,
+          6469.7,
+          169.9,
+          24
+        ],
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "All Star Tower Defense X",
+        "rect": [
+          1371.7,
+          6447.7,
+          159.3,
+          20
+        ],
+        "fontSize": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal"
+      },
+      {
+        "tag": "h1",
+        "text": "ลูกค้าของเรา",
+        "rect": [
+          1653,
+          6445.7,
+          82.4,
+          24
+        ],
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal"
+      }
+    ],
+    "images": [
+      {
+        "alt": "ReaperX Hub",
+        "rect": [
+          41,
+          29,
+          60,
+          41.5
+        ],
+        "natural": [
+          3939,
+          2725
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          134,
+          151.6,
+          500,
+          356.8
+        ],
+        "natural": [
+          625,
+          446
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "Showcase Video",
+        "rect": [
+          29,
+          2478.3,
+          710,
+          399.4
+        ],
+        "natural": [
+          120,
+          90
+        ],
+        "fit": "cover"
+      },
+      {
+        "alt": "",
+        "rect": [
+          29,
+          3509.7,
+          330,
+          330
+        ],
+        "natural": [
+          1254,
+          1254
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          409,
+          3509.7,
+          330,
+          330
+        ],
+        "natural": [
+          1254,
+          1254
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          29,
+          4023.7,
+          330,
+          330
+        ],
+        "natural": [
+          1254,
+          1254
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          320,
+          4753.7,
+          128,
+          128
+        ],
+        "natural": [
+          256,
+          256
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          320,
+          5007.7,
+          128,
+          128
+        ],
+        "natural": [
+          833,
+          833
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          320,
+          5261.7,
+          128,
+          128
+        ],
+        "natural": [
+          2749,
+          2749
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          320,
+          5515.7,
+          128,
+          128
+        ],
+        "natural": [
+          2749,
+          2749
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          -131,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          0,
+          0
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          301,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          733,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          0,
+          0
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          1165,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          1597,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          2029,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          2461,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          0,
+          0
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          2893,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          3325,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          0,
+          0
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          3757,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          4189,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          4621,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          5053,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          0,
+          0
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          5485,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          5917,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          0,
+          0
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          6349,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          6781,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          7213,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          7645,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          0,
+          0
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          8077,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          8509,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          0,
+          0
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          8941,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          9373,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          9805,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          10237,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          0,
+          0
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          10669,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          11101,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          0,
+          0
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          11533,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          11965,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          12397,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          12829,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          0,
+          0
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          13261,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          13693,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          0,
+          0
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          14125,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          14557,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          14989,
+          6445.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          -3875,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          0,
+          0
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          -3443,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          -3011,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          0,
+          0
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          -2579,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          -2147,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          -1715,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          -1283,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          0,
+          0
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          -851,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          -419,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          0,
+          0
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          13,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          445,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          877,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          1309,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          0,
+          0
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          1741,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          2173,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          0,
+          0
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          2605,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          3037,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          3469,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          3901,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          0,
+          0
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          4333,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          4765,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          0,
+          0
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          5197,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          5629,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          6061,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          6493,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          0,
+          0
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          6925,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          7357,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          0,
+          0
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          7789,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          8221,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          8653,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          9085,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          0,
+          0
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          9517,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          9949,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          0,
+          0
+        ],
+        "fit": "fill"
+      },
+      {
+        "alt": "",
+        "rect": [
+          10381,
+          6623.7,
+          48,
+          48
+        ],
+        "natural": [
+          80,
+          80
+        ],
+        "fit": "fill"
+      }
+    ],
+    "fixed": [
+      {
+        "tag": "nav",
+        "cls": "navbar-drop line-regular fixed inset-x-0 top-0 z-50 flex justify-center px-4 pt-4",
+        "position": "fixed",
+        "z": "50",
+        "rect": [
+          0,
+          0,
+          768,
+          83.5
+        ]
+      }
+    ],
+    "overflowOffenders": [
+      {
+        "tag": "div",
+        "cls": "review-track",
+        "rect": [
+          -156,
+          15380,
+          15536
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          -148,
+          252,
+          400
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "div",
+        "cls": "flex items-center justify-between w-full gap-4",
+        "rect": [
+          -131,
+          235,
+          366
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "div",
+        "cls": "flex items-center justify-start w-full text-base",
+        "rect": [
+          -131,
+          44,
+          175
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "img",
+        "cls": "rounded-full w-12 h-12",
+        "rect": [
+          -131,
+          -83,
+          48
+        ],
+        "overflow": "clip"
+      },
+      {
+        "tag": "div",
+        "cls": "flex flex-col items-start justify-center ml-2",
+        "rect": [
+          -75,
+          24.3,
+          99.3
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "h1",
+        "cls": "h-full",
+        "rect": [
+          -75,
+          7.4,
+          82.4
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "h1",
+        "cls": "h-full text-white/70",
+        "rect": [
+          -75,
+          24.3,
+          99.3
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "div",
+        "cls": "flex flex-col items-start justify-center text-white/70 w-full px-2 h-[40%]",
+        "rect": [
+          -131,
+          235,
+          366
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "p",
+        "cls": "h-full w-full",
+        "rect": [
+          -123,
+          227,
+          350
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          716,
+          1116,
+          400
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "div",
+        "cls": "flex items-center justify-between w-full gap-4",
+        "rect": [
+          733,
+          1099,
+          366
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "div",
+        "cls": "flex items-center justify-start w-full text-base",
+        "rect": [
+          733,
+          908,
+          175
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "img",
+        "cls": "rounded-full w-12 h-12",
+        "rect": [
+          733,
+          781,
+          48
+        ],
+        "overflow": "clip"
+      },
+      {
+        "tag": "div",
+        "cls": "flex flex-col items-start justify-center ml-2",
+        "rect": [
+          789,
+          877.5,
+          88.5
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "h1",
+        "cls": "h-full",
+        "rect": [
+          789,
+          871.4,
+          82.4
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "h1",
+        "cls": "h-full text-white/70",
+        "rect": [
+          789,
+          877.5,
+          88.5
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "div",
+        "cls": "flex flex-col items-end justify-center w-full text-base",
+        "rect": [
+          924,
+          1099,
+          175
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "h1",
+        "cls": "text-sm",
+        "rect": [
+          939.7,
+          1099,
+          159.3
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "div",
+        "cls": "",
+        "rect": [
+          1019,
+          1099,
+          80
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "svg",
+        "cls": "lucide lucide-star inline-block fill-[var(--main-color)] stroke-[var(--main-color)] yellow-400",
+        "rect": [
+          1019,
+          1035,
+          16
+        ],
+        "overflow": "hidden"
+      },
+      {
+        "tag": "path",
+        "cls": "",
+        "rect": [
+          1020.3,
+          1033.7,
+          13.3
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "svg",
+        "cls": "lucide lucide-star inline-block fill-[var(--main-color)] stroke-[var(--main-color)] yellow-400",
+        "rect": [
+          1035,
+          1051,
+          16
+        ],
+        "overflow": "hidden"
+      },
+      {
+        "tag": "path",
+        "cls": "",
+        "rect": [
+          1036.3,
+          1049.7,
+          13.3
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "svg",
+        "cls": "lucide lucide-star inline-block fill-[var(--main-color)] stroke-[var(--main-color)] yellow-400",
+        "rect": [
+          1051,
+          1067,
+          16
+        ],
+        "overflow": "hidden"
+      },
+      {
+        "tag": "path",
+        "cls": "",
+        "rect": [
+          1052.3,
+          1065.7,
+          13.3
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "svg",
+        "cls": "lucide lucide-star inline-block fill-[var(--main-color)] stroke-[var(--main-color)] yellow-400",
+        "rect": [
+          1067,
+          1083,
+          16
+        ],
+        "overflow": "hidden"
+      },
+      {
+        "tag": "path",
+        "cls": "",
+        "rect": [
+          1068.3,
+          1081.7,
+          13.3
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "svg",
+        "cls": "lucide lucide-star inline-block fill-[var(--main-color)] stroke-[var(--main-color)] yellow-400",
+        "rect": [
+          1083,
+          1099,
+          16
+        ],
+        "overflow": "hidden"
+      },
+      {
+        "tag": "path",
+        "cls": "",
+        "rect": [
+          1084.3,
+          1097.7,
+          13.3
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "div",
+        "cls": "flex flex-col items-start justify-center text-white/70 w-full px-2 h-[40%]",
+        "rect": [
+          733,
+          1099,
+          366
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "p",
+        "cls": "h-full w-full",
+        "rect": [
+          741,
+          1091,
+          350
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          1148,
+          1548,
+          400
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "div",
+        "cls": "flex items-center justify-between w-full gap-4",
+        "rect": [
+          1165,
+          1531,
+          366
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "div",
+        "cls": "flex items-center justify-start w-full text-base",
+        "rect": [
+          1165,
+          1342.9,
+          177.9
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "img",
+        "cls": "rounded-full w-12 h-12",
+        "rect": [
+          1165,
+          1213,
+          48
+        ],
+        "overflow": "clip"
+      },
+      {
+        "tag": "div",
+        "cls": "flex flex-col items-start justify-center ml-2",
+        "rect": [
+          1221,
+          1390.9,
+          169.9
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "h1",
+        "cls": "h-full",
+        "rect": [
+          1221,
+          1303.4,
+          82.4
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "h1",
+        "cls": "h-full text-white/70",
+        "rect": [
+          1221,
+          1390.9,
+          169.9
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "div",
+        "cls": "flex flex-col items-end justify-center w-full text-base",
+        "rect": [
+          1358.9,
+          1531,
+          172.1
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "h1",
+        "cls": "text-sm",
+        "rect": [
+          1371.7,
+          1531,
+          159.3
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "div",
+        "cls": "",
+        "rect": [
+          1451,
+          1531,
+          80
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "svg",
+        "cls": "lucide lucide-star inline-block fill-[var(--main-color)] stroke-[var(--main-color)] yellow-400",
+        "rect": [
+          1451,
+          1467,
+          16
+        ],
+        "overflow": "hidden"
+      },
+      {
+        "tag": "path",
+        "cls": "",
+        "rect": [
+          1452.3,
+          1465.7,
+          13.3
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "svg",
+        "cls": "lucide lucide-star inline-block fill-[var(--main-color)] stroke-[var(--main-color)] yellow-400",
+        "rect": [
+          1467,
+          1483,
+          16
+        ],
+        "overflow": "hidden"
+      },
+      {
+        "tag": "path",
+        "cls": "",
+        "rect": [
+          1468.3,
+          1481.7,
+          13.3
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "svg",
+        "cls": "lucide lucide-star inline-block fill-[var(--main-color)] stroke-[var(--main-color)] yellow-400",
+        "rect": [
+          1483,
+          1499,
+          16
+        ],
+        "overflow": "hidden"
+      },
+      {
+        "tag": "path",
+        "cls": "",
+        "rect": [
+          1484.3,
+          1497.7,
+          13.3
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "svg",
+        "cls": "lucide lucide-star inline-block fill-[var(--main-color)] stroke-[var(--main-color)] yellow-400",
+        "rect": [
+          1499,
+          1515,
+          16
+        ],
+        "overflow": "hidden"
+      },
+      {
+        "tag": "path",
+        "cls": "",
+        "rect": [
+          1500.3,
+          1513.7,
+          13.3
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "svg",
+        "cls": "lucide lucide-star inline-block fill-[var(--main-color)] stroke-[var(--main-color)] yellow-400",
+        "rect": [
+          1515,
+          1531,
+          16
+        ],
+        "overflow": "hidden"
+      },
+      {
+        "tag": "path",
+        "cls": "",
+        "rect": [
+          1516.3,
+          1529.7,
+          13.3
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "div",
+        "cls": "flex flex-col items-start justify-center text-white/70 w-full px-2 h-[40%]",
+        "rect": [
+          1165,
+          1531,
+          366
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "p",
+        "cls": "h-full w-full",
+        "rect": [
+          1173,
+          1523,
+          350
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "div",
+        "cls": "review-card flex flex-col gap-2 items-center justify-between bg-[rgb(28,31,43)] border border-[rgb(28,31,43)] cursor-default hover:scale-101",
+        "rect": [
+          1580,
+          1980,
+          400
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "div",
+        "cls": "flex items-center justify-between w-full gap-4",
+        "rect": [
+          1597,
+          1963,
+          366
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "div",
+        "cls": "flex items-center justify-start w-full text-base",
+        "rect": [
+          1597,
+          1772,
+          175
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "img",
+        "cls": "rounded-full w-12 h-12",
+        "rect": [
+          1597,
+          1645,
+          48
+        ],
+        "overflow": "clip"
+      },
+      {
+        "tag": "div",
+        "cls": "flex flex-col items-start justify-center ml-2",
+        "rect": [
+          1653,
+          1743.8,
+          90.8
+        ],
+        "overflow": "visible"
+      },
+      {
+        "tag": "h1",
+        "cls": "h-full",
+        "rect": [
+          1653,
+          1735.4,
+          82.4
+        ],
+        "overflow": "visible"
+      }
+    ]
+  }
+}
