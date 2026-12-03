@@ -1,3 +1,5 @@
+![DESIGN.MD by eroth0s — Visual DNA Kit](./assets/banner.jpg)
+
 # Design.md — Visual DNA Vault & AI Design Architect Kit
 
 > **ใช้ Design จาก `DESIGN.md` แบบ 100% — เอาแค่งานออกแบบ UI, ฟอนต์, ธีม, และความพิถีพิถันระดับคนออกแบบระบบตัวจริง โดยไม่เปลี่ยนโครงสร้าง/เนื้อหาของโปรเจกต์คุณให้กลายเป็นเว็บต้นแบบในเอกสาร**
@@ -37,6 +39,8 @@ flowchart LR
 
 ```text
 products/design-md/
+├── assets/
+│   └── banner.jpg                     # README & GitHub social preview banner
 ├── Design.md/                         # คลัง Design Systems ที่ถอดสเปกแล้ว
 │   ├── reaperx.pro/                   # DESIGN.md + tokens.json + uikit/ + pages/ + responsive/
 │   ├── unwor1d/                       # DESIGN.md + tokens.json + pages/ + responsive/
